@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Sermon archive for the Upper Mississippi Valley Network of the Alliance of Reformed Churches: titles, dates, preachers, scripture and links from public church sources.">
+<title>Upper Mississippi Valley Network Sermons (ARC)</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#1f5a7a;--accent2:#2e7fa8;
+--accent-soft:#dceaf2;--link:#18506e;--ok:#2f6b3a;--okbg:#e3f0e4;--warn:#8a5a00;--warnbg:#fbeecf;--no:#6b6259;--nobg:#ece7e0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d08a4a;outline-offset:2px}
+header.site{background:linear-gradient(135deg,#3a2a3f,#1f5a7a 60%,#2e7fa8);color:#fff7ef;padding:28px 20px 24px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600;font-size:clamp(1.5rem,3.2vw,2.3rem);margin:0 0 10px;line-height:1.2}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem;opacity:.95}
+.stats b{font-weight:700}
+main{padding:22px 0 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(60,40,20,.06)}
+.controls{padding:14px 16px;display:grid;grid-template-columns:minmax(220px,2fr) minmax(170px,1.2fr) minmax(110px,.6fr) auto auto;gap:12px;align-items:end}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label,.check{font-size:.8rem;color:var(--muted);font-weight:600}
+input[type=search],select{width:100%;font:inherit;padding:9px 11px;border:1px solid #d9cbbd;border-radius:8px;background:#fff;color:var(--ink)}
+.check{display:flex;align-items:center;gap:8px;padding:9px 0;color:var(--ink);font-size:.92rem;font-weight:500;cursor:pointer;white-space:nowrap}
+.check input{width:18px;height:18px;accent-color:var(--accent)}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:9px 14px}
+button.secondary{background:#fff;color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:16px 2px 8px;font-size:.92rem;color:var(--muted)}
+.tablewrap{overflow-x:auto;border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--accent-soft);color:#4a2a14;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;position:sticky;top:0}
+tbody tr:hover{background:#eef6f8}
+td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.approx{color:var(--accent);font-weight:700;cursor:help;margin-right:2px;border-bottom:1px dotted var(--accent)}
+td.church{white-space:nowrap}
+.tag{display:inline-block;margin-left:6px;font-size:.72rem;padding:1px 7px;border-radius:999px;background:var(--nobg);color:var(--no);vertical-align:middle}
+.tag.up{background:#e2ecf7;color:#274f7a}
+.alt{display:block;font-size:.8rem;color:var(--muted)}
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.pager{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:16px 0 6px}
+.pager .pinfo{min-width:150px;text-align:center;color:var(--muted)}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+section.dir{margin-top:34px}
+details.dirbox>summary{cursor:pointer;list-style:none;padding:16px 18px;font-family:Georgia,serif;font-size:1.25rem;color:#4a2a14}
+details.dirbox>summary::-webkit-details-marker{display:none}
+details.dirbox>summary::before{content:"\25B8";display:inline-block;margin-right:10px;transition:transform .15s}
+details.dirbox[open]>summary::before{transform:rotate(90deg)}
+.dirintro{padding:0 18px 10px;color:var(--muted);font-size:.92rem;margin:0}
+.badge{display:inline-block;font-size:.78rem;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.badge.active{background:var(--okbg);color:var(--ok)}.badge.stale{background:var(--warnbg);color:var(--warn)}.badge.none{background:var(--nobg);color:var(--no)}
+.note{font-size:.78rem;color:var(--muted);margin-top:3px;max-width:520px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.note:hover{display:block;-webkit-line-clamp:unset}
+.muted{color:var(--muted)} .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap} .nowrap{white-space:nowrap}
+td.links{white-space:nowrap}
+footer{color:var(--muted);font-size:.82rem;text-align:center;padding:10px 20px 30px}
+@media (max-width:860px){.controls{grid-template-columns:1fr 1fr}.controls .field.search{grid-column:1/-1}.check{grid-column:1/-1}}
+@media (max-width:700px){
+ .wrap{padding:0 12px}
+ table.sermons thead{display:none}
+ table.sermons,table.sermons tbody,table.sermons tr,table.sermons td{display:block;width:100%}
+ table.sermons tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+ table.sermons td{border:0;padding:2px 0}
+ table.sermons td.church{font-size:.85rem;color:var(--muted)}
+ table.sermons td.title{font-weight:600}
+ table.sermons td.pastor:not(:empty)::before{content:"Pastor: ";color:var(--muted);font-weight:400}
+ table.sermons td.scr:not(:empty)::before{content:"Scripture: ";color:var(--muted)}
+ table.sermons td.pastor:empty,table.sermons td.scr:empty{display:none}
+ table.dir th:nth-child(2),table.dir td:nth-child(2){display:none}
+ .note{display:none}
+}
+@media print{.controls,.pager,button{display:none}}
+
+
+.xlink{display:inline-block;margin-top:10px;color:#e6f6fa;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}
+.policy{font-size:.82rem;opacity:.9;margin:8px 0 0}
+.status{font-size:.82rem;color:var(--muted);min-height:1.2em}
+a.btnlink{display:inline-block;text-align:center;text-decoration:none;border:1px solid var(--accent);color:var(--accent);background:#fff;border-radius:8px;padding:9px 14px;white-space:nowrap}
+.loading{opacity:.55}
+.songs{display:block;font-size:.8rem;color:var(--muted);margin-top:.15rem}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <p class="eyebrow">Sermon Archive · Upper Mississippi Valley Network</p>
+    <h1>Upper Mississippi Valley Network Sermons (ARC)</h1>
+    <div class="stats">
+      <span><b>4,833</b> sermons &amp; worship services</span>
+      <span><b>5,213</b> archived entries in total</span>
+      <span><b>15</b> churches with sermons online of 24 in the network</span>
+      <span>Last updated <b>Dec 16, 2026</b></span>
+    </div>
+    <p class="policy">Listings and links only: titles, dates, preachers and scripture as each church publishes them.</p>
+    <p class="pglink"><a href="passages.html" style="display:inline-block;padding:8px 0;color:#fff7ef;font-weight:600">Browse by Bible passage &rarr;</a></p><p style="margin:0 0 12px"><a href="preachers.html" style="display:inline-block;padding:8px 0;margin-right:18px;color:#fff7ef;font-weight:600">Preachers &rarr;</a><a href="churches.html" style="display:inline-block;padding:8px 0;margin-right:18px;color:#fff7ef;font-weight:600">Churches &rarr;</a><a href="series.html" style="display:inline-block;padding:8px 0;margin-right:18px;color:#fff7ef;font-weight:600">Series &rarr;</a><a href="songs.html" style="display:inline-block;padding:8px 0;margin-right:18px;color:#fff7ef;font-weight:600">Songs &rarr;</a><a href="calendar.html" style="display:inline-block;padding:8px 0;margin-right:18px;color:#fff7ef;font-weight:600">Calendar &rarr;</a></p>
+
+    
+  </div>
+</header>
+<main class="wrap">
+  <section id="archive" aria-labelledby="archive-h">
+    <h2 id="archive-h" style="position:absolute;left:-9999px">Sermon archive</h2>
+    <div class="card controls" role="search">
+      <div class="field search"><label for="q">Search</label>
+        <input type="search" id="q" placeholder="Sermon title, pastor, scripture, church…" autocomplete="off" enterkeyhint="search"></div>
+      <div class="field"><label for="church">Church</label>
+        <select id="church"><option value="">All churches</option><option value="0">Morning Star Church</option><option value="1">Spring Valley Reformed Church</option><option value="3">Ebenezer Reformed Church</option><option value="4">New Life Church (Fruitland Park)</option><option value="7">Thorn Creek Reformed Church</option><option value="9">New Life Community Church</option><option value="10">Trinity Reformed Church (Allison)</option><option value="11">Dumont Reformed Church</option><option value="12">Wellsburg Reformed Church</option><option value="13">North Ridge Community Church</option><option value="14">Emmanuel Reformed Church</option><option value="16">CrossView Church</option><option value="19">Trinity Reformed Church (Pella)</option><option value="20">Cedar Hills Community Church</option><option value="23">Bethel Reformed Church</option></select></div>
+      <div class="field"><label for="year">Year</label>
+        <select id="year"><option value="">All years</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option></select></div>
+      <label class="check" for="others"><input type="checkbox" id="others"> Include upcoming &amp; other uploads</label>
+      <a class="btnlink" href="data/upper-mississippi-valley-sermons.csv" download>Download CSV</a>
+    </div>
+    <div class="bar"><span id="count" aria-live="polite"></span>
+      <span>Dates marked <span class="approx" title="Approximate date">≈</span> are approximate (tap for details).</span></div>
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="card tablewrap">
+      <table class="sermons" id="sermons">
+        <thead><tr><th scope="col">Date</th><th scope="col">Church</th><th scope="col">Sermon</th><th scope="col">Pastor</th><th scope="col">Scripture</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>No sermons match these filters.</div>
+    </div>
+    <nav class="pager" aria-label="Pagination">
+      <button type="button" id="prev" class="secondary">← Previous</button>
+      <span class="pinfo" id="pinfo" aria-live="polite"></span>
+      <button type="button" id="next" class="secondary">Next →</button>
+    </nav>
+  </section>
+  <section class="dir" aria-labelledby="dir-h">
+    <details class="card dirbox">
+      <summary id="dir-h">Upper Mississippi Valley Network Church Directory (24 Churches)</summary>
+      <p class="dirintro">Every Upper Mississippi Valley Network church in the ARC directory (arc21.org). Archived count shows regular sermons / all archived entries. Churches without a verified public sermon feed are listed for completeness.</p>
+      <div class="tablewrap">
+      <table class="dir">
+        <thead><tr><th scope="col">Church</th><th scope="col">Location</th><th scope="col">Status</th><th scope="col" class="num">Archived (regular / all)</th><th scope="col">Date range</th><th scope="col">Links</th></tr></thead>
+        <tbody><tr><td><b>Morning Star Church</b><div class="note"></div></td><td class="nowrap">Lake City, FL</td><td><span class="badge active">Active</span></td><td class="num">64 / 65</td><td class="nowrap">Jun 29, 2025 – Dec 14, 2026</td><td class="links"><a href="https://morningstarchurch.life/" target="_blank" rel="noopener">Website</a> · <a href="https://morningstarchurch.life/sermons/" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@Morningstar_church-R22" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Spring Valley Reformed Church</b><div class="note">The YouTube channel @springvalleychurch4229 is a different church (Spring Valley Church, Kalamazoo area, Wesleyan); not used.</div></td><td class="nowrap">Fulton, IL</td><td><span class="badge active">Active</span></td><td class="num">50 / 52</td><td class="nowrap">Aug 16, 2021 – Jul 24, 2022</td><td class="links"><a href="https://www.springvalleychurch.net/" target="_blank" rel="noopener">Website</a> · <a href="https://www.youtube.com/@springvalleyreformedchurch1795" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Vida de Reino Church</b><div class="note">arc21.org lists only a Facebook page (never collected). A YouTube channel named &quot;Vida de Reino&quot; (@vidadereino_) is a Spanish-language blog/teaching channel registered in Chile and could not be tied to the Sarasota church; not collected.</div></td><td class="nowrap">Sarasota, FL</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"></td></tr><tr><td><b>Ebenezer Reformed Church</b><div class="note"></div></td><td class="nowrap">Morrison, IL</td><td><span class="badge active">Active</span></td><td class="num">202 / 240</td><td class="nowrap">Oct 30, 2016 – Dec 15, 2026</td><td class="links"><a href="https://www.ercmorrison.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.ercmorrison.com/sermons" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@ebenezerreformedchurch2021" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>New Life Church (Fruitland Park)</b><div class="note">No YouTube channel linked from the church site. A YouTube channel &quot;LIFE Church Live Fruitland Park FL&quot; is a different church; not used.</div></td><td class="nowrap">Fruitland Park, FL</td><td><span class="badge active">Active</span></td><td class="num">10 / 11</td><td class="nowrap">Jul 28, 2024 – Oct 20, 2024</td><td class="links"><a href="https://www.newlifefp.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.newlifefp.org/learn/sermons" target="_blank" rel="noopener">Sermons page</a> · <a href="https://feed.podbean.com/newlifefp/feed.xml" target="_blank" rel="noopener">Podcast</a></td></tr><tr><td><b>New Life Church (Fenton)</b><div class="note">arc21.org lists only a Facebook page (never collected). Web searches found only local news items (AroundPtown.com); no website, YouTube channel or podcast.</div></td><td class="nowrap">Fenton, IL</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"></td></tr><tr><td><b>First Reformed Church (Bristow)</b><div class="note">arc21.org lists only a Facebook page (never collected). No website, YouTube channel or podcast found.</div></td><td class="nowrap">Bristow, IA</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"></td></tr><tr><td><b>Thorn Creek Reformed Church</b><div class="note"></div></td><td class="nowrap">South Holland, IL</td><td><span class="badge active">Active</span></td><td class="num">629 / 642</td><td class="nowrap">Jul 19, 2020 – Dec 13, 2026</td><td class="links"><a href="https://www.thorncreek.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.thorncreek.org/videos.html" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@thorncreek5831" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Grace Community Church (Clinton)</b><div class="note">arc21.org lists only a Facebook page (CommRefChurch; never collected). A site for Community Reformed Church at the same address (community-reformed-church.bridgeelementcms.com) gave HTTP 500 / closed the connection on 2026-12-16. Search results for &quot;Grace Community Church&quot; (SermonAudio gccrvia) are a different church in Rock Valley, IA; not used.</div></td><td class="nowrap">Clinton, IA</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"></td></tr><tr><td><b>New Life Community Church</b><div class="note">A YouTube channel named &quot;New Life Community Church&quot; (UCQwCXS2CtSUC04E8D3jQJcg) does not match the podcast sermons and is not linked from the site; not used.</div></td><td class="nowrap">Coralville, IA</td><td><span class="badge active">Active</span></td><td class="num">168 / 168</td><td class="nowrap">Jul 31, 2023 – Dec 13, 2026</td><td class="links"><a href="https://www.newlifecoralville.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.newlifecoralville.org/sermons" target="_blank" rel="noopener">Sermons page</a> · <a href="https://anchor.fm/s/e610b440/podcast/rss" target="_blank" rel="noopener">Podcast</a></td></tr><tr><td><b>Trinity Reformed Church (Allison)</b><div class="note">The channel @cnbvids titled &quot;Trinity Reformed Church&quot; is a Bloomington church; not used.</div></td><td class="nowrap">Allison, IA</td><td><span class="badge active">Active</span></td><td class="num">841 / 862</td><td class="nowrap">Dec 21, 2014 – Dec 13, 2026</td><td class="links"><a href="https://www.trinref.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.youtube.com/@trinityreform122" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Dumont Reformed Church</b><div class="note"></div></td><td class="nowrap">Dumont, IA</td><td><span class="badge active">Active</span></td><td class="num">308 / 335</td><td class="nowrap">Sep 6, 2020 – Dec 13, 2026</td><td class="links"><a href="https://www.dumontreformed.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.dumontreformed.com/sermons" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@dumontreformedchurch" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Wellsburg Reformed Church</b><div class="note"></div></td><td class="nowrap">Wellsburg, IA</td><td><span class="badge active">Active</span></td><td class="num">108 / 109</td><td class="nowrap">Sep 18, 2023 – Dec 13, 2026</td><td class="links"><a href="https://www.youtube.com/@wellsburgreformedchurch1138" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>North Ridge Community Church</b><div class="note"></div></td><td class="nowrap">Eldridge, IA</td><td><span class="badge active">Active</span></td><td class="num">258 / 276</td><td class="nowrap">Aug 30, 2016 – Jan 19, 2025</td><td class="links"><a href="https://northridgecc.com/" target="_blank" rel="noopener">Website</a> · <a href="https://northridgecc.com/weekly-gathering/message-archive" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@northridgecommunitychurch4778" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Emmanuel Reformed Church</b><div class="note"></div></td><td class="nowrap">Morrison, IL</td><td><span class="badge active">Active</span></td><td class="num">317 / 340</td><td class="nowrap">Jan 31, 2021 – Dec 13, 2026</td><td class="links"><a href="https://ecmorrison.org/" target="_blank" rel="noopener">Website</a> · <a href="https://ecmorrison.org/recent-videos/" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@emmanuelchurchmorrison364" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>First Reformed Church (Fulton)</b><div class="note">firstrcafulton.org closed the connection / returned HTTP 500 on 2026-12-16 (two tries). No YouTube channel or podcast could be tied to this church.</div></td><td class="nowrap">Fulton, IL</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"><a href="https://firstrcafulton.org/" target="_blank" rel="noopener">Website</a></td></tr><tr><td><b>CrossView Church</b><div class="note"></div></td><td class="nowrap">Fulton, IL</td><td><span class="badge active">Active</span></td><td class="num">519 / 620</td><td class="nowrap">Apr 26, 2020 – Dec 13, 2026</td><td class="links"><a href="https://wearecrossview.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.wearecrossview.com/media" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@wearecrossview" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Rolling Hills Community Church</b><div class="note">The arc21.org site rhcczellwood.com failed (certificate / closed connection); the church site rollinghillschurchzellwood.com has no sermon archive, video or podcast link. The YouTube channel @rollinghillscommunity is a different multi-site church; not used.</div></td><td class="nowrap">Zellwood, FL</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"><a href="https://rollinghillschurchzellwood.com/" target="_blank" rel="noopener">Website</a></td></tr><tr><td><b>First Reformed Church (Sully)</b><div class="note">Only a Spotify podcast is linked; no YouTube channel or RSS feed found.</div></td><td class="nowrap">Sully, IA</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"><a href="https://sullyfrc.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.sullyfrc.org/watch" target="_blank" rel="noopener">Sermons page</a></td></tr><tr><td><b>Trinity Reformed Church (Pella)</b><div class="note"></div></td><td class="nowrap">Pella, IA</td><td><span class="badge active">Active</span></td><td class="num">603 / 650</td><td class="nowrap">Mar 22, 2020 – Dec 13, 2026</td><td class="links"><a href="https://trinitypella.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.youtube.com/@trinitychurchpella" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Cedar Hills Community Church</b><div class="note"></div></td><td class="nowrap">Cedar Rapids, IA</td><td><span class="badge active">Active</span></td><td class="num">222 / 266</td><td class="nowrap">Jun 26, 2016 – Dec 13, 2026</td><td class="links"><a href="https://cedarhillscr.org/" target="_blank" rel="noopener">Website</a> · <a href="https://cedarhillscr.org/worship/listen/" target="_blank" rel="noopener">Sermons page</a> · <a href="https://www.youtube.com/@cedarhillscr" target="_blank" rel="noopener">YouTube</a></td></tr><tr><td><b>Washington Reformed Church</b><div class="note">wrcackley.org says the service is posted on Facebook (never collected). No YouTube channel or podcast found.</div></td><td class="nowrap">Ackley, IA</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"><a href="http://www.wrcackley.org/" target="_blank" rel="noopener">Website</a></td></tr><tr><td><b>First Reformed Church (Aplington)</b><div class="note">arc21.org lists only a Facebook page (never collected). No website, YouTube channel or podcast found (search results were First Reformed churches in other towns).</div></td><td class="nowrap">Aplington, IA</td><td><span class="badge none">No verified feed</span></td><td class="num">0 / 0</td><td class="nowrap">—</td><td class="links"></td></tr><tr><td><b>Bethel Reformed Church</b><div class="note"></div></td><td class="nowrap">Aplington, IA</td><td><span class="badge active">Active</span></td><td class="num">534 / 577</td><td class="nowrap">Jan 4, 2015 – Dec 6, 2026</td><td class="links"><a href="https://www.bethelreformedchurch.org/" target="_blank" rel="noopener">Website</a> · <a href="https://www.youtube.com/@bethelreformedchurch6515" target="_blank" rel="noopener">YouTube</a></td></tr></tbody>
+      </table>
+      </div>
+    </details>
+  </section>
+</main>
+<footer>Compiled from each church's public YouTube channel (YouTube Data API listings; no transcripts), with sermon details and song titles from public church bulletins only where the service matches clearly. Pastor and scripture are shown only when the source lists them. Page built Dec 16, 2026 6:54 PM ET. <a class="corr" href="correction.html" rel="nofollow">Send a correction</a></footer>
+<script type="application/json" id="meta">{"churches":["Morning Star Church","Spring Valley Reformed Church","Vida de Reino Church","Ebenezer Reformed Church","New Life Church (Fruitland Park)","New Life Church (Fenton)","First Reformed Church (Bristow)","Thorn Creek Reformed Church","Grace Community Church (Clinton)","New Life Community Church","Trinity Reformed Church (Allison)","Dumont Reformed Church","Wellsburg Reformed Church","North Ridge Community Church","Emmanuel Reformed Church","First Reformed Church (Fulton)","CrossView Church","Rolling Hills Community Church","First Reformed Church (Sully)","Trinity Reformed Church (Pella)","Cedar Hills Community Church","Washington Reformed Church","First Reformed Church (Aplington)","Bethel Reformed Church"],"years":["2027","2026","2025","2024","2023","2022","2021","2020","2019","2018","2017","2016","2015","2014"],"counts":{"0":{"2026":[39,40],"2025":[25,25]},"1":{"2022":[25,25],"2021":[25,27]},"3":{"2026":[61,66],"2025":[50,62],"2024":[47,49],"2023":[6,10],"2022":[21,26],"2021":[5,14],"2020":[6,6],"2018":[5,6],"2016":[1,1]},"7":{"2026":[116,118],"2027":[0,1],"2025":[106,106],"2024":[107,109],"2023":[99,99],"2022":[71,72],"2021":[94,101],"2020":[36,36]},"10":{"2026":[53,56],"2025":[56,56],"2024":[55,60],"2023":[51,52],"2022":[58,59],"2021":[77,81],"2020":[202,207],"2019":[56,56],"2018":[58,58],"2017":[63,64],"2016":[61,61],"2015":[48,49],"2014":[3,3]},"11":{"2026":[48,52],"2025":[50,54],"2024":[46,47],"2023":[36,51],"2022":[55,57],"2021":[56,56],"2020":[17,18]},"12":{"2026":[50,50],"2025":[46,46],"2024":[10,10],"2023":[2,3]},"13":{"2026":[0,1],"2025":[1,1],"2024":[47,47],"2023":[50,50],"2022":[53,55],"2021":[61,63],"2020":[45,52],"2017":[0,1],"2016":[1,6]},"14":{"2026":[52,54],"2025":[48,51],"2024":[58,62],"2023":[52,61],"2022":[58,61],"2021":[49,51]},"16":{"2026":[89,99],"2025":[99,113],"2024":[101,124],"2023":[87,136],"2022":[52,53],"2021":[51,52],"2020":[40,43]},"19":{"2026":[86,90],"2025":[92,95],"2024":[90,91],"2023":[92,95],"2022":[86,92],"2021":[95,101],"2020":[62,70],"2019":[0,6],"2018":[0,9],"2016":[0,1]},"20":{"2026":[56,64],"2025":[53,57],"2024":[51,63],"2023":[41,43],"2022":[8,8],"2021":[0,1],"2020":[11,16],"2019":[0,3],"2018":[1,2],"2017":[0,2],"2016":[1,2],"2015":[0,5]},"23":{"2026":[48,52],"2025":[54,58],"2024":[45,56],"2023":[42,42],"2022":[31,31],"2021":[47,48],"2020":[54,69],"2019":[49,52],"2018":[23,24],"2017":[49,49],"2016":[47,51],"2015":[45,45]},"4":{"2024":[10,11]},"9":{"2026":[49,49],"2025":[52,52],"2024":[46,46],"2023":[21,21]}},"yearSizes":{"2027":1,"2026":791,"2025":776,"2024":775,"2023":663,"2022":539,"2021":595,"2020":517,"2019":117,"2018":99,"2017":116,"2016":122,"2015":99,"2014":3},"version":"202612161854","sp":1}</script>
+<script>function SGK(t){t=String(t||'');try{t=t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'');}catch(e){}var m=t.toLowerCase().replace(/[\u2018\u2019'\x60]/g,'').match(/[a-z0-9]+/g);return m?m.join('-').slice(0,80).replace(/-+$/,''):'';}
+function SGL(sp,a){a.forEach(function(t,i){if(i)sp.appendChild(document.createTextNode(' \u00b7 '));var k=SGK(t);if(k){var x=document.createElement('a');x.href='songs/'+k+'.html';x.textContent=t;sp.appendChild(x);}else sp.appendChild(document.createTextNode(t));});}
+(function(){
+"use strict";
+var M = JSON.parse(document.getElementById('meta').textContent);
+var SPG = M.sp ? 1 : 0;
+function sgOf(r){ if (!SPG) return ''; if (r[12]) return r[12]; if (!r[7]) return ''; var m = /[?&]v=([\w-]{11})/.exec(r[6] || ''); return m ? m[1] : ''; }
+var CH = M.churches, PER = 50, MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var $ = function(id){ return document.getElementById(id); };
+var q = $('q'), fc = $('church'), fy = $('year'), fo = $('others'), body = $('rows'), count = $('count'), status = $('status'),
+    prev = $('prev'), next = $('next'), pinfo = $('pinfo'), empty = $('empty'), tbl = $('sermons');
+var page = 1, token = 0, chunks = {}, pf = null, pfLoading = null, lastSearch = null;
+function num(n){ return n.toLocaleString('en-US'); }
+function fmtDate(n){ var t = String(n); return MON[+t.slice(4,6)-1] + ' ' + (+t.slice(6,8)) + ', ' + t.slice(0,4); }
+function el(tag, cls, text){ var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
+function chunk(y){
+  if (!chunks[y]) chunks[y] = fetch('data/y' + y + '.json?v=' + M.version).then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .catch(function(e){ delete chunks[y]; throw e; });
+  return chunks[y];
+}
+function yearCount(y, c, inc){
+  var k = inc ? 1 : 0, n = 0;
+  if (c >= 0) { var cc = M.counts[String(c)]; return cc && cc[y] ? cc[y][k] : 0; }
+  for (var ci in M.counts) { var v = M.counts[ci][y]; if (v) n += v[k]; }
+  return n;
+}
+// row: [date, church, title, alt, pastor, scripture, url, regular, approx, approxNote, tag]
+// row: [date, church, title, alt, pastor, scripture, url, regular, approx, approxNote, tag, songs?]
+function rowFromMeta(m){ return [+m.d, +m.c, m.title || '', m.alt || '', m.p || '', m.s || '', m.u || '', 1, m.ap ? 1 : 0, m.ap || '', m.tag || '', m.so || '']; }
+function render(rows, total, pages, start){
+  body.textContent = '';
+  var frag = document.createDocumentFragment();
+  rows.forEach(function(r){
+    var tr = document.createElement('tr'), td = el('td', 'date');
+    if (r[8]) { var a = el('span', 'approx', '\u2248'); a.title = r[9]; a.setAttribute('aria-label', r[9]); a.tabIndex = 0; a.setAttribute('role', 'button');
+      a.addEventListener('click', function(){ var n = td.querySelector('.alt'); if (n) td.removeChild(n); else td.appendChild(el('span', 'alt', r[9])); });
+      td.appendChild(a); }
+    td.insertBefore(document.createTextNode(fmtDate(r[0])), td.firstChild && td.firstChild.nextSibling);
+    tr.appendChild(td);
+    tr.appendChild(el('td', 'church', CH[r[1]]));
+    var tt = el('td', 'title');
+    var sg = sgOf(r); if (sg) { var link = el('a', null, r[2]); link.href = 's/' + sg + '.html'; tt.appendChild(link); } else if (r[6]) { var link = el('a', null, r[2]); link.href = r[6]; link.target = '_blank'; link.rel = 'noopener noreferrer'; tt.appendChild(link); }
+    else tt.appendChild(document.createTextNode(r[2]));
+    if (r[10]) tt.appendChild(el('span', 'tag' + (r[10].indexOf('Upcoming') === 0 ? ' up' : ''), r[10]));
+    if (r[3]) tt.appendChild(el('span', 'alt', r[3]));
+    if (r[11]) { var sgx = el('span', 'songs', 'Songs: '); SGL(sgx, r[11].split(' \u00b7 ')); tt.appendChild(sgx); }
+    if (sg && r[6]) { var dl = el('a', 'det', /(?:youtube\.com|youtu\.be)\//.test(r[6]) ? 'YouTube' : 'Source'); dl.href = r[6]; dl.target = '_blank'; dl.rel = 'noopener noreferrer'; tt.appendChild(dl); }
+    tr.appendChild(tt);
+    tr.appendChild(el('td', 'pastor', r[4]));
+    tr.appendChild(el('td', 'scr', r[5]));
+    frag.appendChild(tr);
+  });
+  body.appendChild(frag);
+  var inc = fo.checked, end = start + rows.length;
+  count.textContent = total ? (num(total) + ' matching ' + (inc ? 'entries' : 'sermons') + ' \u00b7 showing ' + num(start + 1) + '\u2013' + num(end)) : 'No matching sermons';
+  pinfo.textContent = 'Page ' + num(page) + ' of ' + num(pages);
+  prev.disabled = page <= 1; next.disabled = page >= pages;
+  empty.hidden = total > 0; tbl.hidden = total === 0;
+  tbl.classList.remove('loading');
+}
+function fail(e){ status.textContent = 'Could not load sermons (' + (e && e.message || e) + '). Check your connection and try again.'; tbl.classList.remove('loading'); }
+function browse(my){
+  var c = fc.value === '' ? -1 : +fc.value, y = fy.value, inc = fo.checked;
+  var years = y ? [y] : M.years, total = 0, ns = [];
+  years.forEach(function(yy){ var n = yearCount(yy, c, inc); ns.push(n); total += n; });
+  var pages = Math.max(1, Math.ceil(total / PER)); if (page > pages) page = pages;
+  var start = (page - 1) * PER, end = Math.min(start + PER, total), need = [], acc = 0;
+  years.forEach(function(yy, i){ var a0 = acc, a1 = acc + ns[i]; acc = a1; if (ns[i] && a1 > start && a0 < end) need.push({y: yy, from: Math.max(0, start - a0), to: Math.min(ns[i], end - a0)}); });
+  if (!need.length) { render([], total, pages, start); return; }
+  tbl.classList.add('loading');
+  Promise.all(need.map(function(n){ return chunk(n.y); })).then(function(lists){
+    if (my !== token) return;
+    var out = [];
+    lists.forEach(function(rows, i){
+      var f = rows.filter(function(r){ return (inc || r[7]) && (c < 0 || r[1] === c); });
+      out = out.concat(f.slice(need[i].from, need[i].to));
+    });
+    status.textContent = '';
+    render(out, total, pages, start);
+  }, fail);
+}
+function loadPf(){
+  if (pf) return Promise.resolve(pf);
+  if (!pfLoading) pfLoading = import(new URL('pagefind/pagefind.js', document.baseURI).href).then(function(m){ pf = m; return m.options({excerptLength: 0}).then(function(){ return m; }); })
+    .catch(function(e){ pfLoading = null; throw e; });
+  return pfLoading;
+}
+function search(my){
+  var term = q.value.trim(), c = fc.value, y = fy.value, inc = fo.checked;
+  var filters = {}; if (c !== '') filters.church = c; if (y) filters.year = y; if (!inc) filters.kind = 'sermon';
+  var key = JSON.stringify([term, filters]);
+  tbl.classList.add('loading'); status.textContent = pf ? '' : 'Loading search\u2026';
+  var go = (lastSearch && lastSearch.key === key) ? Promise.resolve(lastSearch.res) :
+    loadPf().then(function(m){ return m.search(term, {filters: filters, sort: {date: 'desc'}}); }).then(function(res){ lastSearch = {key: key, res: res}; return res; });
+  go.then(function(res){
+    if (my !== token || !res) return;
+    var total = res.results.length, pages = Math.max(1, Math.ceil(total / PER)); if (page > pages) page = pages;
+    var start = (page - 1) * PER, slice = res.results.slice(start, start + PER);
+    return Promise.all(slice.map(function(r){ return r.data(); })).then(function(ds){
+      if (my !== token) return;
+      status.textContent = '';
+      render(ds.map(function(d){ var r = rowFromMeta(d.meta || {}); if (d.meta && d.meta.tag) r[7] = 0; return r; }), total, pages, start);
+    });
+  }).catch(fail);
+}
+function apply(){ var my = ++token; if (q.value.trim()) search(my); else browse(my); }
+var deb = null;
+function reset(){ page = 1; apply(); }
+q.addEventListener('input', function(){ clearTimeout(deb); deb = setTimeout(reset, 250); });
+q.addEventListener('focus', function(){ loadPf().catch(function(){}); }, {once: true});
+fc.addEventListener('change', reset); fy.addEventListener('change', reset);
+fo.addEventListener('change', function(){
+  for (var o = 0; o < fc.options.length; o++) { var op = fc.options[o]; if (op.value === '') continue;
+    var cc = M.counts[op.value] || {}, n = 0; for (var yy in cc) n += cc[yy][fo.checked ? 1 : 0];
+    op.textContent = CH[+op.value] + ' (' + num(n) + ')'; }
+  reset(); });
+prev.addEventListener('click', function(){ if (page > 1) { page--; apply(); top(); } });
+next.addEventListener('click', function(){ page++; apply(); top(); });
+function top(){ var t = $('archive'); if (t && t.scrollIntoView) t.scrollIntoView({behavior: 'smooth', block: 'start'}); }
+fo.dispatchEvent(new Event('change'));
+})();
+</script>
+<script src="scripture-links.js?v=3cb7cfd6" defer></script>
+<!--plinks--><script src="preacher-links.js" defer></script>
+</body>
+</html>

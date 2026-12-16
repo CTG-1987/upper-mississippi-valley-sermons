@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Spring Valley Reformed Church — Upper Mississippi Valley Network Sermons (ARC)</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#1f5a7a;--soft:#dceaf2;--link:#18506e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link)}
+header.site{background:linear-gradient(135deg,#3a2a3f,#1f5a7a 60%,#2e7fa8);color:#fff;padding:24px 20px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.1rem);margin:0 0 8px;line-height:1.2}
+header.site a{color:#fff}.back{display:inline-block;margin-top:6px;padding:8px 0;font-size:.95rem}
+.stats{font-size:.92rem;opacity:.95}
+main{padding:18px 0 40px}h2{font-family:Georgia,serif;font-size:1.2rem;margin:20px 0 10px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.ctl label{font-size:.92rem;display:flex;align-items:center;gap:8px;min-height:44px;min-width:0;max-width:100%}
+.ctl select{flex:1;min-width:0;width:100%}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-height:44px;max-width:100%}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.grid.ch{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+.grid.ch .wide{grid-column:span 2}
+.pb{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:6px 4px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);text-align:center;line-height:1.2}
+.pb .pl{font-size:.92rem;font-weight:600}.pb .pn{font-size:.74rem;color:var(--muted)}
+.pb:disabled{opacity:.38;cursor:default}
+.pb.on{background:var(--accent);border-color:var(--accent);color:#fff}.pb.on .pn{color:#fff}
+.pb.wide{width:100%}#oth .pb{max-width:340px;flex-direction:row;gap:8px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d9a05b;outline-offset:2px}
+.sub{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px}
+.rtop{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.84rem;color:var(--muted)}.rd{font-variant-numeric:tabular-nums}
+.rt{font-weight:600;margin:2px 0;overflow-wrap:anywhere}.rm{font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.hint{color:var(--muted);font-size:.92rem}
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+button.more{font:inherit;cursor:pointer;width:100%;min-height:48px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);margin:6px 0}
+footer{color:var(--muted);font-size:.82rem;text-align:center;padding:10px 20px 30px}
+@media (max-width:700px){.wrap{padding:0 12px}.grid{grid-template-columns:repeat(3,1fr)}.grid.ch{grid-template-columns:repeat(5,1fr)}}
+
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.nav a{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;min-height:40px}
+.nav a.cur{background:#fff;color:var(--accent)}
+.plist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.pitem .n{font-size:.8rem;color:var(--muted);white-space:nowrap;text-align:right}
+.pitem:hover{border-color:var(--accent)}
+.kv{color:var(--muted);font-size:.9rem;margin:3px 0}
+.kv b{color:var(--ink)}
+input.q{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:44px;width:100%;background:#fff;color:var(--ink)}
+.ev{font-size:.8rem;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px}
+.links a{margin-right:14px;display:inline-block;padding:8px 0}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.tbl th,table.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+table.tbl td.num,table.tbl th.num{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rch a{color:inherit}
+details.tx{margin-top:6px}
+details.tx>summary{cursor:pointer;color:var(--link);font-weight:600;display:inline-block;min-height:32px;padding:4px 0}
+.txbody{white-space:pre-wrap;max-height:420px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+.txnote{font-size:.78rem;color:var(--muted);margin-top:4px}
+.txbody a.tl{color:inherit;text-decoration:none;border-radius:3px;-webkit-tap-highlight-color:rgba(138,90,43,.18)}
+.txbody a.tl:hover,.txbody a.tl:focus-visible{background:var(--soft);text-decoration:underline dotted}
+.txbody .tsb{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.ser{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0}
+.ser>summary{cursor:pointer;padding:10px 12px;min-height:44px;display:flex;flex-direction:column;gap:2px}
+.ser>summary .rm{font-size:.82rem}
+.sl{margin:0;padding:4px 12px 12px 30px}
+.sl li{padding:5px 0;border-top:1px solid var(--line)}
+.sl .rd{display:inline-block;min-width:5.6rem;color:var(--muted);font-size:.8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs .pb{flex:1 1 150px;min-height:52px}
+.grid.hd{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}
+.grid.hd .wide{grid-column:span 2}
+@media (max-width:700px){.grid.hd{grid-template-columns:repeat(5,1fr)}.plist{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p class="eyebrow">Sermon Archive · Upper Mississippi Valley Network</p>
+<h1>Spring Valley Reformed Church</h1>
+<div class="stats"><b>50</b> sermons &middot; Aug 16, 2021 – Jul 24, 2022 &middot; 2 other uploads</div>
+<a class="back" href="../">← Back to the sermon archive</a>
+<nav class="nav" aria-label="Archive pages"><a href="../passages.html">Bible passages</a><a href="../preachers.html">Preachers</a><a href="../churches.html" class="cur" aria-current="page">Churches</a><a href="../series.html">Series</a><a href="../songs.html">Songs</a><a href="../calendar.html">Calendar</a></nav>
+</div></header>
+<main class="wrap">
+<p class="links"><a href="https://www.springvalleychurch.net/" target="_blank" rel="noopener">Website</a> <a href="https://www.youtube.com/@springvalleyreformedchurch1795" target="_blank" rel="noopener">YouTube</a></p><p class="kv">Fulton, IL</p><p class="kv">The YouTube channel @springvalleychurch4229 is a different church (Spring Valley Church, Kalamazoo area, Wesleyan); not used.</p><div class="psq" id="psq" hidden></div>
+<h2>Recent sermons</h2><div class="rc"><div class="rtop"><span class="rd">Jul 24, 2022</span></div><div class="rt"><a href="../s/unIf2qW8HJA.html">Hebrews 9:11-28 (sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=unIf2qW8HJA" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 9:11-28</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 17, 2022</span></div><div class="rt"><a href="../s/KJdVc6QVaZc.html">Hebrews 9:1-10 (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=KJdVc6QVaZc" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 9:1-10</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 10, 2022</span></div><div class="rt"><a href="../s/mbDzHR2NUcA.html">Hebrews 8:1-13 (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=mbDzHR2NUcA" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 8:1-13</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 3, 2022</span></div><div class="rt"><a href="../s/RxE6XSX7JmA.html">Hebrews 7:11-22 (sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=RxE6XSX7JmA" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 7:11-22</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 3, 2022</span></div><div class="rt"><a href="../s/_uRWlVmEDtg.html">Hebrews 7:23-28 (sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=_uRWlVmEDtg" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 7:23-28</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jun 19, 2022</span></div><div class="rt"><a href="../s/ISQrVmK3B08.html">Hebrews 7:4-10 (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=ISQrVmK3B08" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 7:4-10</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jun 12, 2022</span></div><div class="rt"><a href="../s/wNO8HE-ErKg.html">Hebrews 7:1-3 (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=wNO8HE-ErKg" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 7:1-3</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jun 5, 2022</span></div><div class="rt"><a href="../s/6hHW3I3tdvM.html">Hebrews 6:13-20 (sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=6hHW3I3tdvM" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 6:13-20</span></div></div><div class="rc"><div class="rtop"><span class="rd">May 29, 2022</span></div><div class="rt"><a href="../s/AM2Se5z3deE.html">Preach the Word (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=AM2Se5z3deE" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">2 Timothy 4:1-5</span></div></div><div class="rc"><div class="rtop"><span class="rd">May 15, 2022</span></div><div class="rt"><a href="../s/i2BD7tIwp74.html">Fishing for People</a><a class="det" href="https://www.youtube.com/watch?v=i2BD7tIwp74" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">May 1, 2022</span></div><div class="rt"><a href="../s/uhOoGNFkJ7o.html">Dwelling Place of God</a><a class="det" href="https://www.youtube.com/watch?v=uhOoGNFkJ7o" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Revelation 21:3</span></div></div><div class="rc"><div class="rtop"><span class="rd">May 1, 2022</span></div><div class="rt"><a href="../s/d87nDCL9BDA.html">God&#x27;s Covenant - Genesis through Revelation (Sermon only)</a><a class="det" href="https://www.youtube.com/watch?v=d87nDCL9BDA" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Apr 17, 2022</span></div><div class="rt"><a href="../s/bx2SVWiTUdY.html">Resurrection Sunday 4-17-2022</a><a class="det" href="https://www.youtube.com/watch?v=bx2SVWiTUdY" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Apr 11, 2022</span></div><div class="rt"><a href="../s/7HyLrENns9k.html">Telling His Story (John 20:30-31)</a><a class="det" href="https://www.youtube.com/watch?v=7HyLrENns9k" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">John 20:30-31</span></div></div><div class="rc"><div class="rtop"><span class="rd">Mar 28, 2022</span></div><div class="rt"><a href="../s/Z25GbenlrIw.html">Hebrews 6:9-12 Persevere through God&#x27;s Promises</a><a class="det" href="https://www.youtube.com/watch?v=Z25GbenlrIw" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 6:9-12</span></div></div><div class="rc"><div class="rtop"><span class="rd">Mar 21, 2022</span></div><div class="rt"><a href="../s/fn80V4uyWM4.html">Hebrews 6:4-8</a><a class="det" href="https://www.youtube.com/watch?v=fn80V4uyWM4" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 6:4-8</span></div></div><div class="rc"><div class="rtop"><span class="rd">Mar 14, 2022</span></div><div class="rt"><a href="../s/OnhtumN24ys.html">Hebrews 5:11-6:3 Spiritual Maturity</a><a class="det" href="https://www.youtube.com/watch?v=OnhtumN24ys" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Hebrews 5:11-6:3</span></div></div><div class="rc"><div class="rtop"><span class="rd">Mar 10, 2022</span></div><div class="rt"><a href="../s/yl9UNQZrl70.html">Hebrews 5 1-10</a><a class="det" href="https://www.youtube.com/watch?v=yl9UNQZrl70" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Feb 27, 2022</span></div><div class="rt"><a href="../s/1bx2ZUjkm9c.html">Hebrews 4 14-16</a><a class="det" href="https://www.youtube.com/watch?v=1bx2ZUjkm9c" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Feb 20, 2022</span></div><div class="rt"><a href="../s/VS98iM0eR50.html">Hebrews 4 1-13</a><a class="det" href="https://www.youtube.com/watch?v=VS98iM0eR50" target="_blank" rel="noopener">YouTube</a></div></div><h2 id="all">Full list</h2><p class="hint">Every entry from this church, newest first.</p><label for="incl" style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="incl" style="width:20px;height:20px"> Include upcoming &amp; other uploads</label><div id="full"></div>
+</main>
+<footer>Sermons come from the church’s public website, YouTube channel or podcast feed; pastor and scripture are shown only when the source lists them. <a class="corr" href="../correction.html?church=Spring%20Valley%20Reformed%20Church" rel="nofollow">Send a correction</a></footer>
+<script>var CH={"1":"Spring Valley Reformed Church"},ROWS=[[20220724,1,"Hebrews 9:11-28 (sermon only)","https://www.youtube.com/watch?v=unIf2qW8HJA","","Hebrews 9:11-28",1,0,"unIf2qW8HJA"],[20220717,1,"Hebrews 9:1-10 (Sermon only)","https://www.youtube.com/watch?v=KJdVc6QVaZc","","Hebrews 9:1-10",1,0,"KJdVc6QVaZc"],[20220710,1,"Hebrews 8:1-13 (Sermon only)","https://www.youtube.com/watch?v=mbDzHR2NUcA","","Hebrews 8:1-13",1,0,"mbDzHR2NUcA"],[20220703,1,"Hebrews 7:11-22 (sermon only)","https://www.youtube.com/watch?v=RxE6XSX7JmA","","Hebrews 7:11-22",1,0,"RxE6XSX7JmA"],[20220703,1,"Hebrews 7:23-28 (sermon only)","https://www.youtube.com/watch?v=_uRWlVmEDtg","","Hebrews 7:23-28",1,0,"_uRWlVmEDtg"],[20220619,1,"Hebrews 7:4-10 (Sermon only)","https://www.youtube.com/watch?v=ISQrVmK3B08","","Hebrews 7:4-10",1,0,"ISQrVmK3B08"],[20220612,1,"Hebrews 7:1-3 (Sermon only)","https://www.youtube.com/watch?v=wNO8HE-ErKg","","Hebrews 7:1-3",1,0,"wNO8HE-ErKg"],[20220605,1,"Hebrews 6:13-20 (sermon only)","https://www.youtube.com/watch?v=6hHW3I3tdvM","","Hebrews 6:13-20",1,0,"6hHW3I3tdvM"],[20220529,1,"Preach the Word (Sermon only)","https://www.youtube.com/watch?v=AM2Se5z3deE","","2 Timothy 4:1-5",1,0,"AM2Se5z3deE"],[20220515,1,"Fishing for People","https://www.youtube.com/watch?v=i2BD7tIwp74","","",1,0,"i2BD7tIwp74"],[20220501,1,"Dwelling Place of God","https://www.youtube.com/watch?v=uhOoGNFkJ7o","","Revelation 21:3",1,0,"uhOoGNFkJ7o"],[20220501,1,"God's Covenant - Genesis through Revelation (Sermon only)","https://www.youtube.com/watch?v=d87nDCL9BDA","","",1,0,"d87nDCL9BDA"],[20220417,1,"Resurrection Sunday 4-17-2022","https://www.youtube.com/watch?v=bx2SVWiTUdY","","",1,0,"bx2SVWiTUdY"],[20220411,1,"Telling His Story (John 20:30-31)","https://www.youtube.com/watch?v=7HyLrENns9k","","John 20:30-31",1,0,"7HyLrENns9k"],[20220328,1,"Hebrews 6:9-12 Persevere through God's Promises","https://www.youtube.com/watch?v=Z25GbenlrIw","","Hebrews 6:9-12",1,0,"Z25GbenlrIw"],[20220321,1,"Hebrews 6:4-8","https://www.youtube.com/watch?v=fn80V4uyWM4","","Hebrews 6:4-8",1,0,"fn80V4uyWM4"],[20220314,1,"Hebrews 5:11-6:3 Spiritual Maturity","https://www.youtube.com/watch?v=OnhtumN24ys","","Hebrews 5:11-6:3",1,0,"OnhtumN24ys"],[20220310,1,"Hebrews 5 1-10","https://www.youtube.com/watch?v=yl9UNQZrl70","","",1,0,"yl9UNQZrl70"],[20220227,1,"Hebrews 4 14-16","https://www.youtube.com/watch?v=1bx2ZUjkm9c","","",1,0,"1bx2ZUjkm9c"],[20220220,1,"Hebrews 4 1-13","https://www.youtube.com/watch?v=VS98iM0eR50","","",1,0,"VS98iM0eR50"],[20220214,1,"Hebrews 3 7-19","https://www.youtube.com/watch?v=yR482vMmtVQ","","",1,0,"yR482vMmtVQ"],[20220207,1,"Hebrews 3 1-6","https://www.youtube.com/watch?v=p47f7_WNWlY","","",1,0,"p47f7_WNWlY"],[20220131,1,"Hebrews 2 5-18","https://www.youtube.com/watch?v=B9oo-gqfMCA","","",1,0,"B9oo-gqfMCA"],[20220123,1,"Christ superior to angels","https://www.youtube.com/watch?v=L6b1I-SKVi0","","",1,0,"L6b1I-SKVi0"],[20220123,1,"Hebrews 2 1-4 Pay Attention","https://www.youtube.com/watch?v=J-PuZBJr32Q","","Hebrews 2:1-4",1,0,"J-PuZBJr32Q"],[20211228,1,"Gospel Stewardship","https://www.youtube.com/watch?v=Aw1o-1ZGwGA","","1 Corinthians 9:15-18",1,0,"Aw1o-1ZGwGA"],[20211221,1,"Adoption","https://www.youtube.com/watch?v=DIYOOQ4lj7I","","",1,0,"DIYOOQ4lj7I"],[20211213,1,"Justification by Faith","https://www.youtube.com/watch?v=O20xWgIFleg","","",1,0,"O20xWgIFleg"],[20211205,1,"Christ as King","https://www.youtube.com/watch?v=BTeA4O2VzB4","","",1,0,"BTeA4O2VzB4"],[20211121,1,"Christ as Priest","https://www.youtube.com/watch?v=8neRk6hrFDo","","",1,0,"8neRk6hrFDo"],[20211117,1,"Reformation Sunday 2021","https://www.youtube.com/watch?v=0GjAYd_b0j8","","",1,0,"0GjAYd_b0j8"],[20211115,1,"Ephesians 6 1-9","https://www.youtube.com/watch?v=Dp0QXV_SMNw","","Ephesians 6:1-9",1,0,"Dp0QXV_SMNw"],[20211115,1,"Ephesians 6:10-17","https://www.youtube.com/watch?v=97FgBMmh6-U","","Ephesians 6:10-17",1,0,"97FgBMmh6-U"],[20211114,1,"Christ as Prophet","https://www.youtube.com/watch?v=Djnpb4yeSek","","",1,0,"Djnpb4yeSek"],[20211107,1,"Christ our Mediator","https://www.youtube.com/watch?v=CDKapkCsHzI","","",1,0,"CDKapkCsHzI"],[20211006,1,"082921 Ephesians 4 25-32","https://www.youtube.com/watch?v=WLrbQ0sdUZM","","Ephesians 4:25-32",1,0,"WLrbQ0sdUZM"],[20211006,1,"Ephesians 4 14-16","https://www.youtube.com/watch?v=NByUUTT1BpM","","Ephesians 4:14-16",1,0,"NByUUTT1BpM"],[20211006,1,"Ephesians 4 17-24","https://www.youtube.com/watch?v=3gbxyt56TPQ","","Ephesians 4:17-24",1,0,"3gbxyt56TPQ"],[20211006,1,"Ephesians 4 7-13","https://www.youtube.com/watch?v=tMsRIuPoDFU","","Ephesians 4:7-13",1,0,"tMsRIuPoDFU"],[20211005,1,"Ephesians 5 28-33","https://www.youtube.com/watch?v=tZ6NYTN7x8I","","Ephesians 5:28-33",1,0,"tZ6NYTN7x8I"],[20211002,1,"Focus on the Mission","https://www.youtube.com/watch?v=18DWiLEQn9o","","",0,0,""],[20210927,1,"Ephesians 5 21-27","https://www.youtube.com/watch?v=omn3L7hBYtc","","",1,0,"omn3L7hBYtc"],[20210919,1,"Be Filled and Be Thankful","https://www.youtube.com/watch?v=3RMeApOigoA","","",1,0,"3RMeApOigoA"],[20210912,1,"Light in the World","https://www.youtube.com/watch?v=bpQX2UNqR_Y","","",1,0,"bpQX2UNqR_Y"],[20210907,1,"Ephesians 5 1-7","https://www.youtube.com/watch?v=meW2eVwRsAw","","Ephesians 5:1-7",1,0,"meW2eVwRsAw"],[20210831,1,"Most accurate bible translation","https://www.youtube.com/watch?v=9OZkgTwW3u8","","",1,0,"9OZkgTwW3u8"],[20210830,1,"Ephesians 4 25-32 Faithful followers","https://www.youtube.com/watch?v=0xvljsCcsv4","","",1,0,"0xvljsCcsv4"],[20210828,1,"Ephesians 4:17-24","https://www.youtube.com/watch?v=DXTfflS1i30","","Ephesians 4:17-24",1,0,"DXTfflS1i30"],[20210821,1,"Certainty of Scripture","https://www.youtube.com/watch?v=ePWc8JxxwJY","","",0,0,""],[20210821,1,"Ephesians 4:1-6","https://www.youtube.com/watch?v=OtzpNe0aod8","","Ephesians 4:1-6",1,0,"OtzpNe0aod8"],[20210816,1,"Ephesians 4:14-16","https://www.youtube.com/watch?v=kggyR2SpGHo","","Ephesians 4:14-16",1,0,"kggyR2SpGHo"],[20210816,1,"Ephesians 4:7-13","https://www.youtube.com/watch?v=lu-lJarHXqA","","Ephesians 4:7-13",1,0,"lu-lJarHXqA"]],SM={},CF={},TXO=txo([]);
+var SPON=1,CFP='';
+var CFS=['Heidelberg Catechism','Belgic Confession','Canons of Dort','Belhar Confession','Great Lakes Catechism'],HEADL=['','First Head','Second Head','Third/Fourth Head','Fifth Head'];
+function cfl(c){var s=Math.floor(c/100000),n=c%100000,t=CFS[s];if(!n)return t;if(s===0)return t+' \u00b7 Lord\u2019s Day '+n;if(s===1)return t+' \u00b7 Article '+n;if(s===2){var h=Math.floor(n/100),a=n%100;return t+' \u00b7 '+HEADL[h]+(a?', Article '+a:'');}return t;}
+function $(i){return document.getElementById(i);}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function dnice(n,ap){var s=String(n);if(s.length!==8)return '';var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return(ap?'\u2248 ':'')+M[+s.slice(4,6)-1]+' '+(+s.slice(6))+', '+s.slice(0,4);}
+function mk(r,o){
+  o=o||{};var base=o.base||'',card=el('div','rc'),top=el('div','rtop');
+  top.appendChild(el('span','rd',dnice(r[0],r[7])));
+  if(o.church){var c=el('span','rch');if(o.churchUrl&&o.churchUrl[r[1]]){var a=el('a',null,CH[r[1]]);a.href=o.churchUrl[r[1]];c.appendChild(a);}else c.textContent=CH[r[1]];top.appendChild(c);}
+  card.appendChild(top);
+  var t=el('div','rt');
+  var spu=SPON&&r[8]?base+'s/'+r[8]+'.html':'';if(spu){var a2=el('a',null,r[2]||'(untitled)');a2.href=spu;t.appendChild(a2);}else if(r[3]){var a2=el('a',null,r[2]||'(untitled)');a2.href=r[3];a2.target='_blank';a2.rel='noopener';t.appendChild(a2);}else t.textContent=r[2]||'(untitled)';
+  if(!r[6])t.appendChild(el('span','tag','other upload'));
+  if(r[8]&&SPON&&r[3]){var dl=el('a','det',/(?:youtube\.com|youtu\.be)\//.test(r[3])?'YouTube':'Source');dl.href=r[3];dl.target='_blank';dl.rel='noopener';t.appendChild(dl);}
+  card.appendChild(t);
+  if(o.pastor!==false&&r[4])card.appendChild(el('div','rm','Pastor: '+r[4]));
+  if(r[5]){var d=el('div','rm','Scripture: ');d.appendChild(el('span','scr',r[5]));card.appendChild(d);}
+  if(o.sm&&r[8]&&o.sm[r[8]]){var sd=el('div','rm','Series: '),sa=el('a',null,o.sm[r[8]][0]);sa.href=base+'series.html#'+o.sm[r[8]][1];sd.appendChild(sa);card.appendChild(sd);}
+  if(o.cf&&r[8]&&o.cf[r[8]]){var cd=el('div','rm cfl','Standards: ');o.cf[r[8]].forEach(function(c){var s=Math.floor(c/100000),n=c%100000,ca=el('a','cref',cfl(c));ca.setAttribute('data-c',c);ca.href=CFP?base+CFP+'#'+['hc','bc','cd','bel','glc'][s]+(n&&s<3?'/'+n:''):'#';cd.appendChild(ca);});card.appendChild(cd);}
+  if(o.tx){var vm=/[?&]v=([A-Za-z0-9_-]{11})/.exec(r[3]||'');if(vm&&o.tx[vm[1]]){var td=document.createElement('details');td.className='tx';td.setAttribute('data-v',vm[1]);var ts=document.createElement('summary');ts.textContent='View transcript';td.appendChild(ts);td.appendChild(el('div','txbody',''));card.appendChild(td);}}
+  return card;
+}
+function txo(a){var o={};(a||[]).forEach(function(v){o[v]=1;});return o;}
+
+var incl=$('incl'),box=$('full'),shown=40;
+function draw(){
+  box.textContent='';var list=ROWS.filter(function(r){return incl.checked||r[6];}),n=Math.min(list.length,shown);
+  for(var i=0;i<n;i++)box.appendChild(mk(list[i],{church:false,base:'../',sm:SM,tx:TXO,cf:CF}));
+  if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
+}
+incl.addEventListener('change',function(){shown=40;draw();});draw();
+var SG={};
+window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
+if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
+</script>
+<script src="../scripture-links.js?v=3cb7cfd6" defer></script><script src="../confession-links.js?v=5d7cf356" data-conf="" defer></script>
+<script src="../page-search.js?v=40c18792" data-meta="1" defer></script>
+
+<!--plinks--><script src="../preacher-links.js" defer></script>
+</body>
+</html>

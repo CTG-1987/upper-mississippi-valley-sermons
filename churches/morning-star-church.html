@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Morning Star Church — Upper Mississippi Valley Network Sermons (ARC)</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#1f5a7a;--soft:#dceaf2;--link:#18506e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link)}
+header.site{background:linear-gradient(135deg,#3a2a3f,#1f5a7a 60%,#2e7fa8);color:#fff;padding:24px 20px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.1rem);margin:0 0 8px;line-height:1.2}
+header.site a{color:#fff}.back{display:inline-block;margin-top:6px;padding:8px 0;font-size:.95rem}
+.stats{font-size:.92rem;opacity:.95}
+main{padding:18px 0 40px}h2{font-family:Georgia,serif;font-size:1.2rem;margin:20px 0 10px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.ctl label{font-size:.92rem;display:flex;align-items:center;gap:8px;min-height:44px;min-width:0;max-width:100%}
+.ctl select{flex:1;min-width:0;width:100%}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-height:44px;max-width:100%}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.grid.ch{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+.grid.ch .wide{grid-column:span 2}
+.pb{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:6px 4px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);text-align:center;line-height:1.2}
+.pb .pl{font-size:.92rem;font-weight:600}.pb .pn{font-size:.74rem;color:var(--muted)}
+.pb:disabled{opacity:.38;cursor:default}
+.pb.on{background:var(--accent);border-color:var(--accent);color:#fff}.pb.on .pn{color:#fff}
+.pb.wide{width:100%}#oth .pb{max-width:340px;flex-direction:row;gap:8px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d9a05b;outline-offset:2px}
+.sub{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px}
+.rtop{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.84rem;color:var(--muted)}.rd{font-variant-numeric:tabular-nums}
+.rt{font-weight:600;margin:2px 0;overflow-wrap:anywhere}.rm{font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.hint{color:var(--muted);font-size:.92rem}
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+button.more{font:inherit;cursor:pointer;width:100%;min-height:48px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);margin:6px 0}
+footer{color:var(--muted);font-size:.82rem;text-align:center;padding:10px 20px 30px}
+@media (max-width:700px){.wrap{padding:0 12px}.grid{grid-template-columns:repeat(3,1fr)}.grid.ch{grid-template-columns:repeat(5,1fr)}}
+
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.nav a{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;min-height:40px}
+.nav a.cur{background:#fff;color:var(--accent)}
+.plist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.pitem .n{font-size:.8rem;color:var(--muted);white-space:nowrap;text-align:right}
+.pitem:hover{border-color:var(--accent)}
+.kv{color:var(--muted);font-size:.9rem;margin:3px 0}
+.kv b{color:var(--ink)}
+input.q{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:44px;width:100%;background:#fff;color:var(--ink)}
+.ev{font-size:.8rem;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px}
+.links a{margin-right:14px;display:inline-block;padding:8px 0}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.tbl th,table.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+table.tbl td.num,table.tbl th.num{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rch a{color:inherit}
+details.tx{margin-top:6px}
+details.tx>summary{cursor:pointer;color:var(--link);font-weight:600;display:inline-block;min-height:32px;padding:4px 0}
+.txbody{white-space:pre-wrap;max-height:420px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+.txnote{font-size:.78rem;color:var(--muted);margin-top:4px}
+.txbody a.tl{color:inherit;text-decoration:none;border-radius:3px;-webkit-tap-highlight-color:rgba(138,90,43,.18)}
+.txbody a.tl:hover,.txbody a.tl:focus-visible{background:var(--soft);text-decoration:underline dotted}
+.txbody .tsb{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.ser{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0}
+.ser>summary{cursor:pointer;padding:10px 12px;min-height:44px;display:flex;flex-direction:column;gap:2px}
+.ser>summary .rm{font-size:.82rem}
+.sl{margin:0;padding:4px 12px 12px 30px}
+.sl li{padding:5px 0;border-top:1px solid var(--line)}
+.sl .rd{display:inline-block;min-width:5.6rem;color:var(--muted);font-size:.8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs .pb{flex:1 1 150px;min-height:52px}
+.grid.hd{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}
+.grid.hd .wide{grid-column:span 2}
+@media (max-width:700px){.grid.hd{grid-template-columns:repeat(5,1fr)}.plist{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p class="eyebrow">Sermon Archive · Upper Mississippi Valley Network</p>
+<h1>Morning Star Church</h1>
+<div class="stats"><b>64</b> sermons &middot; Jun 29, 2025 – Dec 14, 2026 &middot; 1 other upload</div>
+<a class="back" href="../">← Back to the sermon archive</a>
+<nav class="nav" aria-label="Archive pages"><a href="../passages.html">Bible passages</a><a href="../preachers.html">Preachers</a><a href="../churches.html" class="cur" aria-current="page">Churches</a><a href="../series.html">Series</a><a href="../songs.html">Songs</a><a href="../calendar.html">Calendar</a></nav>
+</div></header>
+<main class="wrap">
+<p class="links"><a href="https://morningstarchurch.life/" target="_blank" rel="noopener">Website</a> <a href="https://morningstarchurch.life/sermons/" target="_blank" rel="noopener">Sermons page</a> <a href="https://www.youtube.com/@Morningstar_church-R22" target="_blank" rel="noopener">YouTube</a></p><p class="kv">Lake City, FL</p><div class="psq" id="psq" hidden></div>
+<h2>Recent sermons</h2><div class="rc"><div class="rtop"><span class="rd">Dec 14, 2026</span></div><div class="rt"><a href="../s/F50Uzr3__sY.html">Matthew 7:1-6   Beams Are for Buildings</a><a class="det" href="https://www.youtube.com/watch?v=F50Uzr3__sY" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 7:1-6</span></div></div><div class="rc"><div class="rtop"><span class="rd">Dec 7, 2026</span></div><div class="rt"><a href="../s/l8O_0lynmiM.html">Matthew 6:25-34</a><a class="det" href="https://www.youtube.com/watch?v=l8O_0lynmiM" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:25-34</span></div></div><div class="rc"><div class="rtop"><span class="rd">Nov 30, 2026</span></div><div class="rt"><a href="../s/sXlcsODp7y4.html">Matthew 6:22-24</a><a class="det" href="https://www.youtube.com/watch?v=sXlcsODp7y4" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:22-24</span></div></div><div class="rc"><div class="rtop"><span class="rd">Nov 23, 2026</span></div><div class="rt"><a href="../s/fVUGxLIgGsY.html">Matthew 6:19-21</a><a class="det" href="https://www.youtube.com/watch?v=fVUGxLIgGsY" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:19-21</span></div></div><div class="rc"><div class="rtop"><span class="rd">Nov 16, 2026</span></div><div class="rt"><a href="../s/v0KsPx4KOug.html">Matthew 6:16-18</a><a class="det" href="https://www.youtube.com/watch?v=v0KsPx4KOug" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:16-18</span></div></div><div class="rc"><div class="rtop"><span class="rd">Nov 9, 2026</span></div><div class="rt"><a href="../s/c62QUF5ZrXE.html">Matthew 6:13</a><a class="det" href="https://www.youtube.com/watch?v=c62QUF5ZrXE" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:13</span></div></div><div class="rc"><div class="rtop"><span class="rd">Nov 2, 2026</span></div><div class="rt"><a href="../s/KzAoVy9BCtw.html">Matthew 6:12</a><a class="det" href="https://www.youtube.com/watch?v=KzAoVy9BCtw" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:12</span></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 19, 2026</span></div><div class="rt"><a href="../s/EqPb5E6W5Qc.html">Matthew 6:11</a><a class="det" href="https://www.youtube.com/watch?v=EqPb5E6W5Qc" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:11</span></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 12, 2026</span></div><div class="rt"><a href="../s/dmF9tUBPHCQ.html">Matthew 6:10-B</a><a class="det" href="https://www.youtube.com/watch?v=dmF9tUBPHCQ" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:10</span></div></div><div class="rc"><div class="rtop"><span class="rd">Sep 21, 2026</span></div><div class="rt"><a href="../s/8CMNVVf3IMs.html">Matthew 6:10</a><a class="det" href="https://www.youtube.com/watch?v=8CMNVVf3IMs" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:10</span></div></div><div class="rc"><div class="rtop"><span class="rd">Sep 14, 2026</span></div><div class="rt"><a href="../s/xghnBFc462I.html">Matthew 6:9-B</a><a class="det" href="https://www.youtube.com/watch?v=xghnBFc462I" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:9</span></div></div><div class="rc"><div class="rtop"><span class="rd">Sep 1, 2026</span></div><div class="rt"><a href="../s/dtvGfAL6xQ0.html">Matthew 6:9</a><a class="det" href="https://www.youtube.com/watch?v=dtvGfAL6xQ0" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:9</span></div></div><div class="rc"><div class="rtop"><span class="rd">Aug 24, 2026</span></div><div class="rt"><a href="../s/YcSqLRSluxs.html">Mathew 6:5-8</a><a class="det" href="https://www.youtube.com/watch?v=YcSqLRSluxs" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Aug 16, 2026</span></div><div class="rt"><a href="../s/u9TegpHqhys.html">Matthew 6:1-4</a><a class="det" href="https://www.youtube.com/watch?v=u9TegpHqhys" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 6:1-4</span></div></div><div class="rc"><div class="rtop"><span class="rd">Aug 11, 2026</span></div><div class="rt"><a href="../s/P8BzIx3SDoA.html">Matthew 5:43-48</a><a class="det" href="https://www.youtube.com/watch?v=P8BzIx3SDoA" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 5:43-48</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 27, 2026</span></div><div class="rt"><a href="../s/ncEVHG2TbS0.html">Matthew 5:38-42</a><a class="det" href="https://www.youtube.com/watch?v=ncEVHG2TbS0" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 5:38-42</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 20, 2026</span></div><div class="rt"><a href="../s/iLiHExLrrzo.html">Mathew 5:33-37</a><a class="det" href="https://www.youtube.com/watch?v=iLiHExLrrzo" target="_blank" rel="noopener">YouTube</a></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 15, 2026</span></div><div class="rt"><a href="../s/Kd6xTfWf4ec.html">Matthew 5:31-32</a><a class="det" href="https://www.youtube.com/watch?v=Kd6xTfWf4ec" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 5:31-32</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 8, 2026</span></div><div class="rt"><a href="../s/4qM9hsWMCf4.html">Matthew 5: 27-30</a><a class="det" href="https://www.youtube.com/watch?v=4qM9hsWMCf4" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 5:27-30</span></div></div><div class="rc"><div class="rtop"><span class="rd">Jun 29, 2026</span></div><div class="rt"><a href="../s/icnypOnOo_Y.html">Matthew 5:21-26</a><a class="det" href="https://www.youtube.com/watch?v=icnypOnOo_Y" target="_blank" rel="noopener">YouTube</a></div><div class="rm">Scripture: <span class="scr">Matthew 5:21-26</span></div></div><h2 id="all">Full list</h2><p class="hint">Every entry from this church, newest first.</p><label for="incl" style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="incl" style="width:20px;height:20px"> Include upcoming &amp; other uploads</label><div id="full"></div>
+</main>
+<footer>Sermons come from the church’s public website, YouTube channel or podcast feed; pastor and scripture are shown only when the source lists them. <a class="corr" href="../correction.html?church=Morning%20Star%20Church" rel="nofollow">Send a correction</a></footer>
+<script>var CH={"0":"Morning Star Church"},ROWS=[[20261214,0,"Matthew 7:1-6   Beams Are for Buildings","https://www.youtube.com/watch?v=F50Uzr3__sY","","Matthew 7:1-6",1,0,"F50Uzr3__sY"],[20261207,0,"Matthew 6:25-34","https://www.youtube.com/watch?v=l8O_0lynmiM","","Matthew 6:25-34",1,0,"l8O_0lynmiM"],[20261130,0,"Matthew 6:22-24","https://www.youtube.com/watch?v=sXlcsODp7y4","","Matthew 6:22-24",1,0,"sXlcsODp7y4"],[20261123,0,"Matthew 6:19-21","https://www.youtube.com/watch?v=fVUGxLIgGsY","","Matthew 6:19-21",1,0,"fVUGxLIgGsY"],[20261116,0,"Matthew 6:16-18","https://www.youtube.com/watch?v=v0KsPx4KOug","","Matthew 6:16-18",1,0,"v0KsPx4KOug"],[20261109,0,"Matthew 6:13","https://www.youtube.com/watch?v=c62QUF5ZrXE","","Matthew 6:13",1,0,"c62QUF5ZrXE"],[20261102,0,"Matthew 6:12","https://www.youtube.com/watch?v=KzAoVy9BCtw","","Matthew 6:12",1,0,"KzAoVy9BCtw"],[20261019,0,"Matthew 6:11","https://www.youtube.com/watch?v=EqPb5E6W5Qc","","Matthew 6:11",1,0,"EqPb5E6W5Qc"],[20261012,0,"Matthew 6:10-B","https://www.youtube.com/watch?v=dmF9tUBPHCQ","","Matthew 6:10",1,0,"dmF9tUBPHCQ"],[20260921,0,"Matthew 6:10","https://www.youtube.com/watch?v=8CMNVVf3IMs","","Matthew 6:10",1,0,"8CMNVVf3IMs"],[20260914,0,"Matthew 6:9-B","https://www.youtube.com/watch?v=xghnBFc462I","","Matthew 6:9",1,0,"xghnBFc462I"],[20260901,0,"Matthew 6:9","https://www.youtube.com/watch?v=dtvGfAL6xQ0","","Matthew 6:9",1,0,"dtvGfAL6xQ0"],[20260824,0,"Mathew 6:5-8","https://www.youtube.com/watch?v=YcSqLRSluxs","","",1,0,"YcSqLRSluxs"],[20260816,0,"Matthew 6:1-4","https://www.youtube.com/watch?v=u9TegpHqhys","","Matthew 6:1-4",1,0,"u9TegpHqhys"],[20260816,0,"Welcome to Morningstar","https://www.youtube.com/watch?v=0Qm8FcAqjpk","","",0,0,""],[20260811,0,"Matthew 5:43-48","https://www.youtube.com/watch?v=P8BzIx3SDoA","","Matthew 5:43-48",1,0,"P8BzIx3SDoA"],[20260727,0,"Matthew 5:38-42","https://www.youtube.com/watch?v=ncEVHG2TbS0","","Matthew 5:38-42",1,0,"ncEVHG2TbS0"],[20260720,0,"Mathew 5:33-37","https://www.youtube.com/watch?v=iLiHExLrrzo","","",1,0,"iLiHExLrrzo"],[20260715,0,"Matthew 5:31-32","https://www.youtube.com/watch?v=Kd6xTfWf4ec","","Matthew 5:31-32",1,0,"Kd6xTfWf4ec"],[20260708,0,"Matthew 5: 27-30","https://www.youtube.com/watch?v=4qM9hsWMCf4","","Matthew 5:27-30",1,0,"4qM9hsWMCf4"],[20260629,0,"Matthew 5:21-26","https://www.youtube.com/watch?v=icnypOnOo_Y","","Matthew 5:21-26",1,0,"icnypOnOo_Y"],[20260618,0,"Matthew 5:17-20","https://www.youtube.com/watch?v=kFg2DwAdQuc","","Matthew 5:17-20",1,0,"kFg2DwAdQuc"],[20260518,0,"Hebrews 11:8-10 Warren Wood","https://www.youtube.com/watch?v=aGU0zhd7R5o","","Hebrews 11:8-10",1,0,"aGU0zhd7R5o"],[20260518,0,"Matthew 5:10-12","https://www.youtube.com/watch?v=4jSSaqFYBnE","","Matthew 5:10-12",1,0,"4jSSaqFYBnE"],[20260518,0,"Matthew 5:13-16","https://www.youtube.com/watch?v=qzmI5piQc6c","","Matthew 5:13-16",1,0,"qzmI5piQc6c"],[20260420,0,"Matthew 5:9","https://www.youtube.com/watch?v=i3ECwLfeE5Q","","Matthew 5:9",1,0,"i3ECwLfeE5Q"],[20260416,0,"Matthew 5:8","https://www.youtube.com/watch?v=RCP8cEttXzk","","Matthew 5:8",1,0,"RCP8cEttXzk"],[20260329,0,"Matthew 5:7","https://www.youtube.com/watch?v=5rX40pi8XgM","","Matthew 5:7",1,0,"5rX40pi8XgM"],[20260325,0,"Matthew 5:6","https://www.youtube.com/watch?v=_9vNPL0Ya9E","","Matthew 5:6",1,0,"_9vNPL0Ya9E"],[20260315,0,"Matthew 5:5","https://www.youtube.com/watch?v=M3rBGW9wqjI","","Matthew 5:5",1,0,"M3rBGW9wqjI"],[20260309,0,"Matthew 5:4","https://www.youtube.com/watch?v=8Xvd8JQkAO4","","Matthew 5:4",1,0,"8Xvd8JQkAO4"],[20260226,0,"Matthew 5:1-2","https://www.youtube.com/watch?v=wgnR4tQrpl8","","Matthew 5:1-2",1,0,"wgnR4tQrpl8"],[20260223,0,"Matthew-4:23-25","https://www.youtube.com/watch?v=dHCpTjammno","","",1,0,"dHCpTjammno"],[20260210,0,"Matthew 4:18-22","https://www.youtube.com/watch?v=SBaN5ecYnxg","","Matthew 4:18-22",1,0,"SBaN5ecYnxg"],[20260201,0,"Matthew 4:12-17","https://www.youtube.com/watch?v=OL6UFm-r7nU","","Matthew 4:12-17",1,0,"OL6UFm-r7nU"],[20260125,0,"Matthew 4:1-11","https://www.youtube.com/watch?v=gzFU8W-QsdY","","Matthew 4:1-11",1,0,"gzFU8W-QsdY"],[20260118,0,"Matthew 3:13-17","https://www.youtube.com/watch?v=nHRTpk_LigI","","Matthew 3:13-17",1,0,"nHRTpk_LigI"],[20260111,0,"Matthew 3:1-12","https://www.youtube.com/watch?v=7fTWFxqCVtM","","Matthew 3:1-12",1,0,"7fTWFxqCVtM"],[20260104,0,"Matthew 2:13-23","https://www.youtube.com/watch?v=OL5HG2mxH-Q","","Matthew 2:13-23",1,0,"OL5HG2mxH-Q"],[20260103,0,"Matthew 5:3","https://www.youtube.com/watch?v=FuC2_XfmJP4","","Matthew 5:3",1,0,"FuC2_XfmJP4"],[20251228,0,"Matthew 2:1-12","https://www.youtube.com/watch?v=gQ5wRD2PPTY","","Matthew 2:1-12",1,0,"gQ5wRD2PPTY"],[20251221,0,"Matthew 1:18-25","https://www.youtube.com/watch?v=jDXiGEoFie8","","Matthew 1:18-25",1,0,"jDXiGEoFie8"],[20251207,0,"Matthew 1:7-17","https://www.youtube.com/watch?v=KZa-cKMmF6w","","Matthew 1:7-17",1,0,"KZa-cKMmF6w"],[20251130,0,"Matthew 1:1-6","https://www.youtube.com/watch?v=joiCq1ez7IA","","Matthew 1:1-6",1,0,"joiCq1ez7IA"],[20251124,0,"Malachi 4:1-4","https://www.youtube.com/watch?v=j0tnyCLNeX4","","Malachi 4:1-4",1,0,"j0tnyCLNeX4"],[20251116,0,"Malachi 3:13-18","https://www.youtube.com/watch?v=ALbnmpjhwPk","","Malachi 3:13-18",1,0,"ALbnmpjhwPk"],[20251109,0,"Malachi 3:6-12","https://www.youtube.com/watch?v=ZJWxt5LrKUY","","Malachi 3:6-12",1,0,"ZJWxt5LrKUY"],[20251102,0,"Malachi 2:17-3:5","https://www.youtube.com/watch?v=N0M-U6xawKs","","Malachi 2:17-3:5",1,0,"N0M-U6xawKs"],[20251027,0,"Malachi 2:10-16","https://www.youtube.com/watch?v=e8c1mRrn3ig","","Malachi 2:10-16",1,0,"e8c1mRrn3ig"],[20251019,0,"Malachi 2:1-9","https://www.youtube.com/watch?v=as50JR75whw","","Malachi 2:1-9",1,0,"as50JR75whw"],[20251012,0,"Malachi 1:11-14","https://www.youtube.com/watch?v=QDgmFVGmeqw","","Malachi 1:11-14",1,0,"QDgmFVGmeqw"],[20251006,0,"Malachi 1:6-10","https://www.youtube.com/watch?v=fti8fRdYmCo","","Malachi 1:6-10",1,0,"fti8fRdYmCo"],[20250928,0,"Malachi 1:1-5","https://www.youtube.com/watch?v=2Iy0idK7wZw","","Malachi 1:1-5",1,0,"2Iy0idK7wZw"],[20250924,0,"Colossians 4:7-18","https://www.youtube.com/watch?v=-jzwW8n2k4E","","Colossians 4:7-18",1,0,"-jzwW8n2k4E"],[20250914,0,"Colossians 4:1-6","https://www.youtube.com/watch?v=dQndM_6Tkb4","","Colossians 4:1-6",1,0,"dQndM_6Tkb4"],[20250907,0,"Colossians 3:18-25","https://www.youtube.com/watch?v=7V-Y8BS8i54","","Colossians 3:18-25",1,0,"7V-Y8BS8i54"],[20250831,0,"Colossians 3:11-17","https://www.youtube.com/watch?v=y6cB1ITYvOU","","Colossians 3:11-17",1,0,"y6cB1ITYvOU"],[20250824,0,"Colossians 3:1-10","https://www.youtube.com/watch?v=UC3LD0jz8O8","","Colossians 3:1-10",1,0,"UC3LD0jz8O8"],[20250823,0,"Colossians 2:16-23","https://www.youtube.com/watch?v=rrm177vJO5s","","Colossians 2:16-23",1,0,"rrm177vJO5s"],[20250810,0,"Colossians 2:6-15","https://www.youtube.com/watch?v=p2JFmdVy8GA","","Colossians 2:6-15",1,0,"p2JFmdVy8GA"],[20250803,0,"Colossians 1:24-2:5","https://www.youtube.com/watch?v=4_X0_5uj3JM","","Colossians 1:24-2:5",1,0,"4_X0_5uj3JM"],[20250721,0,"Colossians 1:9-14","https://www.youtube.com/watch?v=QTQvINNuhWs","","Colossians 1:9-14",1,0,"QTQvINNuhWs"],[20250720,0,"Colossians 1:15-20","https://www.youtube.com/watch?v=uFY2wi50bJg","","Colossians 1:15-20",1,0,"uFY2wi50bJg"],[20250706,0,"Colossians 1:3-8","https://www.youtube.com/watch?v=fmMnlrY5-jw","","Colossians 1:3-8",1,0,"fmMnlrY5-jw"],[20250629,0,"Colossians 1: 1-2","https://www.youtube.com/watch?v=_SK7nET3i1w","","Colossians 1:1-2",1,0,"_SK7nET3i1w"]],SM={},CF={},TXO=txo([]);
+var SPON=1,CFP='';
+var CFS=['Heidelberg Catechism','Belgic Confession','Canons of Dort','Belhar Confession','Great Lakes Catechism'],HEADL=['','First Head','Second Head','Third/Fourth Head','Fifth Head'];
+function cfl(c){var s=Math.floor(c/100000),n=c%100000,t=CFS[s];if(!n)return t;if(s===0)return t+' \u00b7 Lord\u2019s Day '+n;if(s===1)return t+' \u00b7 Article '+n;if(s===2){var h=Math.floor(n/100),a=n%100;return t+' \u00b7 '+HEADL[h]+(a?', Article '+a:'');}return t;}
+function $(i){return document.getElementById(i);}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function dnice(n,ap){var s=String(n);if(s.length!==8)return '';var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return(ap?'\u2248 ':'')+M[+s.slice(4,6)-1]+' '+(+s.slice(6))+', '+s.slice(0,4);}
+function mk(r,o){
+  o=o||{};var base=o.base||'',card=el('div','rc'),top=el('div','rtop');
+  top.appendChild(el('span','rd',dnice(r[0],r[7])));
+  if(o.church){var c=el('span','rch');if(o.churchUrl&&o.churchUrl[r[1]]){var a=el('a',null,CH[r[1]]);a.href=o.churchUrl[r[1]];c.appendChild(a);}else c.textContent=CH[r[1]];top.appendChild(c);}
+  card.appendChild(top);
+  var t=el('div','rt');
+  var spu=SPON&&r[8]?base+'s/'+r[8]+'.html':'';if(spu){var a2=el('a',null,r[2]||'(untitled)');a2.href=spu;t.appendChild(a2);}else if(r[3]){var a2=el('a',null,r[2]||'(untitled)');a2.href=r[3];a2.target='_blank';a2.rel='noopener';t.appendChild(a2);}else t.textContent=r[2]||'(untitled)';
+  if(!r[6])t.appendChild(el('span','tag','other upload'));
+  if(r[8]&&SPON&&r[3]){var dl=el('a','det',/(?:youtube\.com|youtu\.be)\//.test(r[3])?'YouTube':'Source');dl.href=r[3];dl.target='_blank';dl.rel='noopener';t.appendChild(dl);}
+  card.appendChild(t);
+  if(o.pastor!==false&&r[4])card.appendChild(el('div','rm','Pastor: '+r[4]));
+  if(r[5]){var d=el('div','rm','Scripture: ');d.appendChild(el('span','scr',r[5]));card.appendChild(d);}
+  if(o.sm&&r[8]&&o.sm[r[8]]){var sd=el('div','rm','Series: '),sa=el('a',null,o.sm[r[8]][0]);sa.href=base+'series.html#'+o.sm[r[8]][1];sd.appendChild(sa);card.appendChild(sd);}
+  if(o.cf&&r[8]&&o.cf[r[8]]){var cd=el('div','rm cfl','Standards: ');o.cf[r[8]].forEach(function(c){var s=Math.floor(c/100000),n=c%100000,ca=el('a','cref',cfl(c));ca.setAttribute('data-c',c);ca.href=CFP?base+CFP+'#'+['hc','bc','cd','bel','glc'][s]+(n&&s<3?'/'+n:''):'#';cd.appendChild(ca);});card.appendChild(cd);}
+  if(o.tx){var vm=/[?&]v=([A-Za-z0-9_-]{11})/.exec(r[3]||'');if(vm&&o.tx[vm[1]]){var td=document.createElement('details');td.className='tx';td.setAttribute('data-v',vm[1]);var ts=document.createElement('summary');ts.textContent='View transcript';td.appendChild(ts);td.appendChild(el('div','txbody',''));card.appendChild(td);}}
+  return card;
+}
+function txo(a){var o={};(a||[]).forEach(function(v){o[v]=1;});return o;}
+
+var incl=$('incl'),box=$('full'),shown=40;
+function draw(){
+  box.textContent='';var list=ROWS.filter(function(r){return incl.checked||r[6];}),n=Math.min(list.length,shown);
+  for(var i=0;i<n;i++)box.appendChild(mk(list[i],{church:false,base:'../',sm:SM,tx:TXO,cf:CF}));
+  if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
+}
+incl.addEventListener('change',function(){shown=40;draw();});draw();
+var SG={};
+window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
+if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
+</script>
+<script src="../scripture-links.js?v=3cb7cfd6" defer></script><script src="../confession-links.js?v=5d7cf356" data-conf="" defer></script>
+<script src="../page-search.js?v=40c18792" data-meta="1" defer></script>
+
+<!--plinks--><script src="../preacher-links.js" defer></script>
+</body>
+</html>

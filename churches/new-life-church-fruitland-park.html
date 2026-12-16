@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>New Life Church (Fruitland Park) — Upper Mississippi Valley Network Sermons (ARC)</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#1f5a7a;--soft:#dceaf2;--link:#18506e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link)}
+header.site{background:linear-gradient(135deg,#3a2a3f,#1f5a7a 60%,#2e7fa8);color:#fff;padding:24px 20px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.1rem);margin:0 0 8px;line-height:1.2}
+header.site a{color:#fff}.back{display:inline-block;margin-top:6px;padding:8px 0;font-size:.95rem}
+.stats{font-size:.92rem;opacity:.95}
+main{padding:18px 0 40px}h2{font-family:Georgia,serif;font-size:1.2rem;margin:20px 0 10px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.ctl label{font-size:.92rem;display:flex;align-items:center;gap:8px;min-height:44px;min-width:0;max-width:100%}
+.ctl select{flex:1;min-width:0;width:100%}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-height:44px;max-width:100%}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.grid.ch{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+.grid.ch .wide{grid-column:span 2}
+.pb{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:6px 4px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);text-align:center;line-height:1.2}
+.pb .pl{font-size:.92rem;font-weight:600}.pb .pn{font-size:.74rem;color:var(--muted)}
+.pb:disabled{opacity:.38;cursor:default}
+.pb.on{background:var(--accent);border-color:var(--accent);color:#fff}.pb.on .pn{color:#fff}
+.pb.wide{width:100%}#oth .pb{max-width:340px;flex-direction:row;gap:8px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d9a05b;outline-offset:2px}
+.sub{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px}
+.rtop{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.84rem;color:var(--muted)}.rd{font-variant-numeric:tabular-nums}
+.rt{font-weight:600;margin:2px 0;overflow-wrap:anywhere}.rm{font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.hint{color:var(--muted);font-size:.92rem}
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+button.more{font:inherit;cursor:pointer;width:100%;min-height:48px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);margin:6px 0}
+footer{color:var(--muted);font-size:.82rem;text-align:center;padding:10px 20px 30px}
+@media (max-width:700px){.wrap{padding:0 12px}.grid{grid-template-columns:repeat(3,1fr)}.grid.ch{grid-template-columns:repeat(5,1fr)}}
+
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.nav a{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;min-height:40px}
+.nav a.cur{background:#fff;color:var(--accent)}
+.plist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.pitem .n{font-size:.8rem;color:var(--muted);white-space:nowrap;text-align:right}
+.pitem:hover{border-color:var(--accent)}
+.kv{color:var(--muted);font-size:.9rem;margin:3px 0}
+.kv b{color:var(--ink)}
+input.q{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:44px;width:100%;background:#fff;color:var(--ink)}
+.ev{font-size:.8rem;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px}
+.links a{margin-right:14px;display:inline-block;padding:8px 0}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.tbl th,table.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+table.tbl td.num,table.tbl th.num{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rch a{color:inherit}
+details.tx{margin-top:6px}
+details.tx>summary{cursor:pointer;color:var(--link);font-weight:600;display:inline-block;min-height:32px;padding:4px 0}
+.txbody{white-space:pre-wrap;max-height:420px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+.txnote{font-size:.78rem;color:var(--muted);margin-top:4px}
+.txbody a.tl{color:inherit;text-decoration:none;border-radius:3px;-webkit-tap-highlight-color:rgba(138,90,43,.18)}
+.txbody a.tl:hover,.txbody a.tl:focus-visible{background:var(--soft);text-decoration:underline dotted}
+.txbody .tsb{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.ser{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0}
+.ser>summary{cursor:pointer;padding:10px 12px;min-height:44px;display:flex;flex-direction:column;gap:2px}
+.ser>summary .rm{font-size:.82rem}
+.sl{margin:0;padding:4px 12px 12px 30px}
+.sl li{padding:5px 0;border-top:1px solid var(--line)}
+.sl .rd{display:inline-block;min-width:5.6rem;color:var(--muted);font-size:.8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs .pb{flex:1 1 150px;min-height:52px}
+.grid.hd{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}
+.grid.hd .wide{grid-column:span 2}
+@media (max-width:700px){.grid.hd{grid-template-columns:repeat(5,1fr)}.plist{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p class="eyebrow">Sermon Archive · Upper Mississippi Valley Network</p>
+<h1>New Life Church (Fruitland Park)</h1>
+<div class="stats"><b>10</b> sermons &middot; Jul 28, 2024 – Oct 20, 2024 &middot; <b>1</b> preacher &middot; 1 other upload</div>
+<a class="back" href="../">← Back to the sermon archive</a>
+<nav class="nav" aria-label="Archive pages"><a href="../passages.html">Bible passages</a><a href="../preachers.html">Preachers</a><a href="../churches.html" class="cur" aria-current="page">Churches</a><a href="../series.html">Series</a><a href="../songs.html">Songs</a><a href="../calendar.html">Calendar</a></nav>
+</div></header>
+<main class="wrap">
+<p class="links"><a href="https://www.newlifefp.org/" target="_blank" rel="noopener">Website</a> <a href="https://www.newlifefp.org/learn/sermons" target="_blank" rel="noopener">Sermons page</a> <a href="https://feed.podbean.com/newlifefp/feed.xml" target="_blank" rel="noopener">Podcast</a></p><p class="kv">Fruitland Park, FL</p><p class="kv">No YouTube channel linked from the church site. A YouTube channel &quot;LIFE Church Live Fruitland Park FL&quot; is a different church; not used.</p><div class="psq" id="psq" hidden></div>
+<h2>Preachers</h2><div class="plist"><a class="pitem" href="../preachers.html#christian-dove"><span>Christian Dove</span><span class="n">9</span></a></div><h2>Recent sermons</h2><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x5fdcdd6a9.html">Holy Baptism: On Earth As It Is In Heaven #07</a><a class="det" href="https://newlifefp.podbean.com/e/holy-baptism-on-earth-as-it-is-in-heaven-07/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x5890e1ef6.html">Holy Communion: On Earth As It Is In Heaven #05</a><a class="det" href="https://newlifefp.podbean.com/e/holy-communion-on-earth-as-it-is-in-heaven-05/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x1442e585a.html">Holy Songs: On Earth As It Is In Heaven #06</a><a class="det" href="https://newlifefp.podbean.com/e/holy-songs-on-earth-as-it-is-in-heaven-06/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/xef8f8c82a.html">Ruth 1 - In the Face of Calamity: Ruth&#x27;s Faith and Naomi&#x27;s Bitterness</a><a class="det" href="https://newlifefp.podbean.com/e/ruth-1-in-the-face-of-calamity-ruths-faith-and-naomis-bitterness/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div><div class="rm">Scripture: <span class="scr">Ruth 1</span></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x0a67e3e2f.html">Ruth 2A - A Providential Meeting: Ruth&#x27;s Labor and Boaz&#x27; Charity</a><a class="det" href="https://newlifefp.podbean.com/e/ruth-2-a-providential-meeting-ruths-labor-and-boaz-charity/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x7c4133892.html">Ruth 2B - The Kinsman Redeemer: God&#x27;s Law and Boaz&#x27; Duty</a><a class="det" href="https://newlifefp.podbean.com/e/ruth-3-the-kinsman-redeemer-gods-law-and-boaz-duty/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Oct 20, 2024</span></div><div class="rt"><a href="../s/x0dd54d588.html">The Law: On Earth As It Is In Heaven #04</a><a class="det" href="https://newlifefp.podbean.com/e/the-law-on-earth-as-it-is-in-heaven-04/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Aug 11, 2024</span></div><div class="rt"><a href="../s/x4f7b7aa8a.html">Prayer: On Earth As It Is In Heaven Series #03</a><a class="det" href="https://newlifefp.podbean.com/e/prayer-on-earth-as-it-is-in-heaven-series-03/" target="_blank" rel="noopener">Source</a></div></div><div class="rc"><div class="rtop"><span class="rd">Aug 11, 2024</span></div><div class="rt"><a href="../s/xdae8dd138.html">Repentance &amp; Confession: On Earth as it is In Heaven #02</a><a class="det" href="https://newlifefp.podbean.com/e/on-earth-as-it-is-in-heaven-02-repentance-confession/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><div class="rc"><div class="rtop"><span class="rd">Jul 28, 2024</span></div><div class="rt"><a href="../s/x458b08570.html">Whose Worship Is It Anyway?: On Earth As It Is In Heaven #01</a><a class="det" href="https://newlifefp.podbean.com/e/whose-worship-is-it-anyway/" target="_blank" rel="noopener">Source</a></div><div class="rm">Pastor: <a class="plink" href="../preachers.html#christian-dove">Rev. Christian Dove</a></div></div><h2 id="all">Full list</h2><p class="hint">Every entry from this church, newest first.</p><label for="incl" style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="incl" style="width:20px;height:20px"> Include upcoming &amp; other uploads</label><div id="full"></div>
+</main>
+<footer>Sermons come from the church’s public website, YouTube channel or podcast feed; pastor and scripture are shown only when the source lists them. <a class="corr" href="../correction.html?church=New%20Life%20Church%20%28Fruitland%20Park%29" rel="nofollow">Send a correction</a></footer>
+<script>var CH={"4":"New Life Church (Fruitland Park)"},ROWS=[[20241020,4,"Holy Baptism: On Earth As It Is In Heaven #07","https://newlifefp.podbean.com/e/holy-baptism-on-earth-as-it-is-in-heaven-07/","Rev. Christian Dove","",1,0,"x5fdcdd6a9"],[20241020,4,"Holy Communion: On Earth As It Is In Heaven #05","https://newlifefp.podbean.com/e/holy-communion-on-earth-as-it-is-in-heaven-05/","Rev. Christian Dove","",1,0,"x5890e1ef6"],[20241020,4,"Holy Songs: On Earth As It Is In Heaven #06","https://newlifefp.podbean.com/e/holy-songs-on-earth-as-it-is-in-heaven-06/","Rev. Christian Dove","",1,0,"x1442e585a"],[20241020,4,"Ruth 1 - In the Face of Calamity: Ruth's Faith and Naomi's Bitterness","https://newlifefp.podbean.com/e/ruth-1-in-the-face-of-calamity-ruths-faith-and-naomis-bitterness/","Rev. Christian Dove","Ruth 1",1,0,"xef8f8c82a"],[20241020,4,"Ruth 2A - A Providential Meeting: Ruth's Labor and Boaz' Charity","https://newlifefp.podbean.com/e/ruth-2-a-providential-meeting-ruths-labor-and-boaz-charity/","Rev. Christian Dove","",1,0,"x0a67e3e2f"],[20241020,4,"Ruth 2B - The Kinsman Redeemer: God's Law and Boaz' Duty","https://newlifefp.podbean.com/e/ruth-3-the-kinsman-redeemer-gods-law-and-boaz-duty/","Rev. Christian Dove","",1,0,"x7c4133892"],[20241020,4,"Ruth 3- A Scheme in the Dark: Naomi's Plot and the Redeemer's Test","https://newlifefp.podbean.com/e/ruth-3-a-scheme-in-the-dark-naomis-plot-and-the-redeemers-test/","Rev. Christian Dove","",0,0,""],[20241020,4,"The Law: On Earth As It Is In Heaven #04","https://newlifefp.podbean.com/e/the-law-on-earth-as-it-is-in-heaven-04/","Rev. Christian Dove","",1,0,"x0dd54d588"],[20240811,4,"Prayer: On Earth As It Is In Heaven Series #03","https://newlifefp.podbean.com/e/prayer-on-earth-as-it-is-in-heaven-series-03/","","",1,0,"x4f7b7aa8a"],[20240811,4,"Repentance & Confession: On Earth as it is In Heaven #02","https://newlifefp.podbean.com/e/on-earth-as-it-is-in-heaven-02-repentance-confession/","Rev. Christian Dove","",1,0,"xdae8dd138"],[20240728,4,"Whose Worship Is It Anyway?: On Earth As It Is In Heaven #01","https://newlifefp.podbean.com/e/whose-worship-is-it-anyway/","Rev. Christian Dove","",1,0,"x458b08570"]],SM={},CF={},TXO=txo([]);
+var SPON=1,CFP='';
+var CFS=['Heidelberg Catechism','Belgic Confession','Canons of Dort','Belhar Confession','Great Lakes Catechism'],HEADL=['','First Head','Second Head','Third/Fourth Head','Fifth Head'];
+function cfl(c){var s=Math.floor(c/100000),n=c%100000,t=CFS[s];if(!n)return t;if(s===0)return t+' \u00b7 Lord\u2019s Day '+n;if(s===1)return t+' \u00b7 Article '+n;if(s===2){var h=Math.floor(n/100),a=n%100;return t+' \u00b7 '+HEADL[h]+(a?', Article '+a:'');}return t;}
+function $(i){return document.getElementById(i);}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function dnice(n,ap){var s=String(n);if(s.length!==8)return '';var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return(ap?'\u2248 ':'')+M[+s.slice(4,6)-1]+' '+(+s.slice(6))+', '+s.slice(0,4);}
+function mk(r,o){
+  o=o||{};var base=o.base||'',card=el('div','rc'),top=el('div','rtop');
+  top.appendChild(el('span','rd',dnice(r[0],r[7])));
+  if(o.church){var c=el('span','rch');if(o.churchUrl&&o.churchUrl[r[1]]){var a=el('a',null,CH[r[1]]);a.href=o.churchUrl[r[1]];c.appendChild(a);}else c.textContent=CH[r[1]];top.appendChild(c);}
+  card.appendChild(top);
+  var t=el('div','rt');
+  var spu=SPON&&r[8]?base+'s/'+r[8]+'.html':'';if(spu){var a2=el('a',null,r[2]||'(untitled)');a2.href=spu;t.appendChild(a2);}else if(r[3]){var a2=el('a',null,r[2]||'(untitled)');a2.href=r[3];a2.target='_blank';a2.rel='noopener';t.appendChild(a2);}else t.textContent=r[2]||'(untitled)';
+  if(!r[6])t.appendChild(el('span','tag','other upload'));
+  if(r[8]&&SPON&&r[3]){var dl=el('a','det',/(?:youtube\.com|youtu\.be)\//.test(r[3])?'YouTube':'Source');dl.href=r[3];dl.target='_blank';dl.rel='noopener';t.appendChild(dl);}
+  card.appendChild(t);
+  if(o.pastor!==false&&r[4])card.appendChild(el('div','rm','Pastor: '+r[4]));
+  if(r[5]){var d=el('div','rm','Scripture: ');d.appendChild(el('span','scr',r[5]));card.appendChild(d);}
+  if(o.sm&&r[8]&&o.sm[r[8]]){var sd=el('div','rm','Series: '),sa=el('a',null,o.sm[r[8]][0]);sa.href=base+'series.html#'+o.sm[r[8]][1];sd.appendChild(sa);card.appendChild(sd);}
+  if(o.cf&&r[8]&&o.cf[r[8]]){var cd=el('div','rm cfl','Standards: ');o.cf[r[8]].forEach(function(c){var s=Math.floor(c/100000),n=c%100000,ca=el('a','cref',cfl(c));ca.setAttribute('data-c',c);ca.href=CFP?base+CFP+'#'+['hc','bc','cd','bel','glc'][s]+(n&&s<3?'/'+n:''):'#';cd.appendChild(ca);});card.appendChild(cd);}
+  if(o.tx){var vm=/[?&]v=([A-Za-z0-9_-]{11})/.exec(r[3]||'');if(vm&&o.tx[vm[1]]){var td=document.createElement('details');td.className='tx';td.setAttribute('data-v',vm[1]);var ts=document.createElement('summary');ts.textContent='View transcript';td.appendChild(ts);td.appendChild(el('div','txbody',''));card.appendChild(td);}}
+  return card;
+}
+function txo(a){var o={};(a||[]).forEach(function(v){o[v]=1;});return o;}
+
+var incl=$('incl'),box=$('full'),shown=40;
+function draw(){
+  box.textContent='';var list=ROWS.filter(function(r){return incl.checked||r[6];}),n=Math.min(list.length,shown);
+  for(var i=0;i<n;i++)box.appendChild(mk(list[i],{church:false,base:'../',sm:SM,tx:TXO,cf:CF}));
+  if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
+}
+incl.addEventListener('change',function(){shown=40;draw();});draw();
+var SG={};
+window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
+if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
+</script>
+<script src="../scripture-links.js?v=3cb7cfd6" defer></script><script src="../confession-links.js?v=5d7cf356" data-conf="" defer></script>
+<script src="../page-search.js?v=40c18792" data-meta="1" defer></script>
+
+<!--plinks--><script src="../preacher-links.js" defer></script>
+</body>
+</html>
