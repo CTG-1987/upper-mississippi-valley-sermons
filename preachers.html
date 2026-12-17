@@ -95,6 +95,7 @@ details.tx>summary{cursor:pointer;color:var(--link);font-weight:600;display:inli
 <label for="pq" style="width:100%">Find a preacher <input class="q" type="search" id="pq" placeholder="Name" autocomplete="off"></label>
 <label for="chsel" style="gap:8px">Church <select id="chsel"><option value="">All churches</option></select></label>
 <label for="incl"><input type="checkbox" id="incl"> Include upcoming &amp; other uploads</label>
+<label for="sortsel" style="gap:8px" id="sortlab">Sort <select id="sortsel"><option value="count">Most sermons</option><option value="az">A to Z</option></select></label>
 </div>
 <div class="psq" id="psq" hidden></div>
 <section id="view" aria-live="polite"></section>
@@ -126,7 +127,13 @@ function mk(r,o){
 }
 function txo(a){var o={};(a||[]).forEach(function(v){o[v]=1;});return o;}
 
-var chs=$('chsel'),incl=$('incl'),pq=$('pq'),view=$('view'),shown=40;
+var chs=$('chsel'),incl=$('incl'),pq=$('pq'),view=$('view'),shown=40,sortsel=$('sortsel');
+var TT={pastor:1,pastors:1,paster:1,pr:1,rev:1,reverend:1,dr:1,chaplain:1,chaplin:1,elder:1,past:1,revd:1};
+function pkey(name){var s=String(name||'').replace(/\s+/g,' ').trim(),p=s.split(' ');while(p.length>1&&TT[p[0].toLowerCase().replace(/^[.,;:]+|[.,;:]+$/g,'')])p.shift();return p.join(' ').toLowerCase();}
+function azOn(){return !!sortsel&&sortsel.value==='az';}
+function cmpStr(x,y){return x<y?-1:x>y?1:0;}
+function saveSort(){try{var u=new URL(location.href);if(azOn())u.searchParams.set('sort','az');else u.searchParams.delete('sort');history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(e){}}
+try{if(sortsel&&new URLSearchParams(location.search).get('sort')==='az')sortsel.value='az';}catch(e){}
 for(var i=0;i<CH.length;i++){var o=el('option',null,CH[i]);o.value=i;chs.appendChild(o);}
 function ok(r){return(incl.checked||r[6])&&(chs.value===''||r[1]===+chs.value);}
 function tally(){var n=P.map(function(){return[0,99999999,0];});for(var k=0;k<ROWS.length;k++){var r=ROWS[k];if(!ok(r))continue;var t=n[r[9]];t[0]++;if(r[0]&&r[0]<t[1])t[1]=r[0];if(r[0]>t[2])t[2]=r[0];}return n;}
@@ -134,7 +141,8 @@ function slugAt(){return decodeURIComponent((location.hash||'').replace(/^#/,'')
 function drawIndex(){
   view.textContent='';var n=tally(),q=pq.value.trim().toLowerCase(),list=[];
   for(var i=0;i<P.length;i++){if(!n[i][0])continue;if(q&&P[i][0].toLowerCase().indexOf(q)<0&&P[i][2].join(' ').toLowerCase().indexOf(q)<0)continue;list.push(i);}
-  list.sort(function(a,b){return n[b][0]-n[a][0]||(P[a][0]<P[b][0]?-1:1);});
+  if(azOn())list.sort(function(a,b){return cmpStr(pkey(P[a][0]),pkey(P[b][0]))||n[b][0]-n[a][0]||cmpStr(P[a][0],P[b][0]);});
+  else list.sort(function(a,b){return n[b][0]-n[a][0]||(P[a][0]<P[b][0]?-1:1);});
   view.appendChild(el('h2',null,list.length+' preacher'+(list.length===1?'':'s')));
   var g=el('div','plist');
   list.forEach(function(i){var a=el('a','pitem');a.href='#'+P[i][1];a.appendChild(el('span',null,P[i][0]));a.appendChild(el('span','n',n[i][0]+' sermon'+(n[i][0]===1?'':'s')+(P[i][4]?' \u00b7 first name only':'')));g.appendChild(a);});
@@ -148,7 +156,7 @@ function drawPerson(pi){
   if(p[4])view.appendChild(el('p','kv','Listed by first name only in the source, so it is not merged with any full name.'));
   if(p[3])view.appendChild(el('p','kv','Possibly the same person as '+p[3]+' (same church), but not merged because the source gives only a first name.'));
   if(p[2].length>1||(p[2][0]&&p[2][0]!==p[0]))view.appendChild(el('p','kv','Listed in the archive as: '+p[2].join(' \u00b7 ')));
-  var cs=Object.keys(byc).sort(function(a,b){return byc[b]-byc[a];});
+  var cs=Object.keys(byc).sort(azOn()?function(a,b){return cmpStr(String(CH[a]).toLowerCase(),String(CH[b]).toLowerCase())||byc[b]-byc[a];}:function(a,b){return byc[b]-byc[a];});
   if(cs.length){var d=el('p','kv');d.appendChild(el('b',null,'Churches: '));cs.forEach(function(c,j){if(j)d.appendChild(document.createTextNode(' \u00b7 '));if(CU[c]){var a=el('a',null,CH[c]);a.href=CU[c];d.appendChild(a);}else d.appendChild(document.createTextNode(CH[c]));d.appendChild(document.createTextNode(' ('+byc[c]+')'));});view.appendChild(d);}
   var n=Math.min(rows.length,shown);
   for(var i=0;i<n;i++)view.appendChild(mk(rows[i],{church:true,churchUrl:CU,pastor:false,sm:SM,tx:TXO,cf:CF}));
@@ -161,7 +169,8 @@ function draw(){
   if(pi>=0)drawPerson(pi);else drawIndex();
 }
 function redraw(){shown=40;draw();}
-incl.addEventListener('change',redraw);chs.addEventListener('change',redraw);pq.addEventListener('input',function(){if(slugAt()){history.replaceState(null,'',location.pathname);}redraw();});
+incl.addEventListener('change',redraw);chs.addEventListener('change',redraw);pq.addEventListener('input',function(){if(slugAt()){history.replaceState(null,'',location.pathname+location.search);}redraw();});
+if(sortsel)sortsel.addEventListener('change',function(){saveSort();redraw();});
 window.addEventListener('hashchange',function(){shown=40;draw();window.scrollTo(0,0);});
 draw();
 var SG={"PoFoKixhzXw":["Fierce","Living Hope","King of Kings","O Praise the Name"],"TXX2_oQjJqo":["Even If","Battle Belongs","O Come, O Come, Emmanuel","Come, Thou Long Expected Jesus","Unashamed"],"NlCe4urvmKk":["That’s My King","Still Waters (Psalm 23)","Come, Ye Thankful People Come","Testimony"],"x951caf667":["O Come, All Ye Faithful","Joy To The World","Away In A Manger","Beautiful Star of Bethlehem"],"x18eadab21":["Angels We Have Heard On High","Hark, The Herald Angels Sing","Away In A Manger","Infant Holy, Infant Lowly"],"x803ba29cf":["Holy Forever","Come Thou Long Expected Jesus","Away In A Manger","Hymn of Joy"]};
