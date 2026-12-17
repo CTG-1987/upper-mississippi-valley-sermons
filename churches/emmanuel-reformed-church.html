@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={"X29acC4p1JQ":["The First Noel","Angels We Have Heard on High","Joy to the World"],"TXX2_oQjJqo":["Even If","Battle Belongs","O Come, O Come, Emmanuel","Come, Thou Long Expected Jesus","Unashamed"],"HtN365mvDWY":["Blessed Be Your Name","I Speak Jesus","Now Thank We All Our God","Great Things"],"NlCe4urvmKk":["That’s My King","Still Waters (Psalm 23)","Come, Ye Thankful People Come","Testimony"]};
+var SG={"Hdc6_nO-3pA":["Hark, the Herald Angels Sing","Who Else","O Little Town of Bethlehem","Build My Life"],"X29acC4p1JQ":["The First Noel","Angels We Have Heard on High","Joy to the World"],"TXX2_oQjJqo":["Even If","Battle Belongs","O Come, O Come, Emmanuel","Come, Thou Long Expected Jesus","Unashamed"],"HtN365mvDWY":["Blessed Be Your Name","I Speak Jesus","Now Thank We All Our God","Great Things"],"ezDUoE7NENw":["Great is Thy Faithfulness","Great Is the Lord"],"NlCe4urvmKk":["That’s My King","Still Waters (Psalm 23)","Come, Ye Thankful People Come","Testimony"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 
