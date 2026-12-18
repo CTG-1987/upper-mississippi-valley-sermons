@@ -1,6 +1,6 @@
 /* Cross-network preacher links (flag link_preachers_cross_network). Adds "Also on <other network> (N sermons)" on a preacher's section of preachers.html. */
 (function(){
-var X={"ron-lugten":[["Harvest Sermons",29,"https://ctg-1987.github.io/harvest-sermons/preachers.html#ron-lugten"]]};
+var X={"ron-lugten":[["Harvest Sermons",29,"https://reformedsermonarchive.org/harvest-sermons/preachers.html#ron-lugten"]]};
 if(!/preachers\.html$/.test(location.pathname))return;
 function slugAt(){try{return decodeURIComponent((location.hash||'').replace(/^#/,''));}catch(e){return '';}}
 function put(){var s=slugAt(),x=X[s],v=document.getElementById('view');if(!v)return;var old=v.querySelector('p.xnet');

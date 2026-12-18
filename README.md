@@ -2,7 +2,7 @@
 
 Sermon **metadata** archive for the Upper Mississippi Valley Network of the Alliance of Reformed Churches (ARC): 24 churches (14 Iowa, 6 Illinois, 4 Florida).
 
-- Live site: https://ctg-1987.github.io/upper-mississippi-valley-sermons/
+- Live site: https://reformedsermonarchive.org/upper-mississippi-valley-sermons/
 - Repo: https://github.com/CTG-1987/upper-mississippi-valley-sermons (GitHub Pages, branch `main`, root)
 
 What is listed: title, date, preacher, scripture, link, short description, song titles and church, only as each church publishes them

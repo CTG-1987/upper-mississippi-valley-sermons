@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ctg-1987.github.io/upper-mississippi-valley-sermons/sitemap.xml
+Sitemap: https://reformedsermonarchive.org/upper-mississippi-valley-sermons/sitemap.xml
